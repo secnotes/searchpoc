@@ -1,5 +1,621 @@
 [
   {
+    "CVE": "CVE-2026-88771",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-88771"
+  },
+  {
+    "CVE": "CVE-2026-116512",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-116512"
+  },
+  {
+    "CVE": "CVE-2026-145672",
+    "PoC": "https://github.com/markmini1234/CVE-2026-145672-poc"
+  },
+  {
+    "CVE": "CVE-2026-120442",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-120442"
+  },
+  {
+    "CVE": "CVE-2026-136716",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-136716"
+  },
+  {
+    "CVE": "CVE-2026-98260",
+    "PoC": "https://github.com/ch1y1z1/cve-2026-98260-timer-build"
+  },
+  {
+    "CVE": "CVE-2026-140348",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-140348"
+  },
+  {
+    "CVE": "CVE-2019-2215",
+    "PoC": "https://github.com/PerDaw/CVE-2019-2215-Samsung-SM-G930F"
+  },
+  {
+    "CVE": "CVE-2026-86974",
+    "PoC": "https://github.com/3j27/jsToWasm-CVE-2026-86974-partial-register-control"
+  },
+  {
+    "CVE": "CVE-2025-29927",
+    "PoC": "https://github.com/Tw0side/cve-2025-29927-lab"
+  },
+  {
+    "CVE": "CVE-2026-145693",
+    "PoC": "https://github.com/AmesianX/CVE-2026-145693-poc"
+  },
+  {
+    "CVE": "CVE-2026-98432",
+    "PoC": "https://github.com/CaptainAI-Labs/CaptainAILAbs-LPE-CVE-2026-98432"
+  },
+  {
+    "CVE": "CVE-2026-35418",
+    "PoC": "https://github.com/0xUnd3adBeef/CVE-2026-35418-rePOC"
+  },
+  {
+    "CVE": "CVE-2026-53362",
+    "PoC": "https://github.com/fax77829yz/CVE-2026-53362_ipv6_frag_escape"
+  },
+  {
+    "CVE": "CVE-2026-65761",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-65761"
+  },
+  {
+    "CVE": "CVE-2026-63077",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-63077"
+  },
+  {
+    "CVE": "CVE-2026-63030",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-63030"
+  },
+  {
+    "CVE": "CVE-2026-62032",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-62032"
+  },
+  {
+    "CVE": "CVE-2026-61740",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-61740"
+  },
+  {
+    "CVE": "CVE-2026-124002",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-124002"
+  },
+  {
+    "CVE": "CVE-2026-118423",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-118423"
+  },
+  {
+    "CVE": "CVE-2026-116747",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-116747"
+  },
+  {
+    "CVE": "CVE-2026-110372",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-110372"
+  },
+  {
+    "CVE": "CVE-2026-105740",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-105740"
+  },
+  {
+    "CVE": "CVE-2025-2611",
+    "PoC": "https://github.com/Jonathan1010/CVE-2025-2611"
+  },
+  {
+    "CVE": "CVE-2025-2563",
+    "PoC": "https://github.com/Jonathan1010/CVE-2025-2563"
+  },
+  {
+    "CVE": "CVE-2026-61511",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-61511"
+  },
+  {
+    "CVE": "CVE-2025-24813",
+    "PoC": "https://github.com/Jonathan1010/CVE-2025-24813"
+  },
+  {
+    "CVE": "CVE-2026-61560",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-61560"
+  },
+  {
+    "CVE": "CVE-2026-146594",
+    "PoC": "https://github.com/D7EAD/CVE-2026-146594"
+  },
+  {
+    "CVE": "CVE-2026-146593",
+    "PoC": "https://github.com/D7EAD/CVE-2026-146593"
+  },
+  {
+    "CVE": "CVE-2026-145650",
+    "PoC": "https://github.com/markmini1234/CVE-2026-145650-poc"
+  },
+  {
+    "CVE": "CVE-2026-72529",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-72529"
+  },
+  {
+    "CVE": "CVE-2026-42897",
+    "PoC": "https://github.com/dinosn/CVE-2026-42897"
+  },
+  {
+    "CVE": "CVE-2026-82456",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-82456"
+  },
+  {
+    "CVE": "CVE-2026-61500",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-61500"
+  },
+  {
+    "CVE": "CVE-2026-82329",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-82329"
+  },
+  {
+    "CVE": "CVE-2026-82222",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-82222"
+  },
+  {
+    "CVE": "CVE-2026-81578",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-81578"
+  },
+  {
+    "CVE": "CVE-2026-80462",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-80462"
+  },
+  {
+    "CVE": "CVE-2026-77806",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-77806"
+  },
+  {
+    "CVE": "CVE-2026-76904",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-76904"
+  },
+  {
+    "CVE": "CVE-2026-76460",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-76460"
+  },
+  {
+    "CVE": "CVE-2026-76268",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-76268"
+  },
+  {
+    "CVE": "CVE-2026-75650",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-75650"
+  },
+  {
+    "CVE": "CVE-2026-75128",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-75128"
+  },
+  {
+    "CVE": "CVE-2026-73969",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-73969"
+  },
+  {
+    "CVE": "CVE-2026-73034",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-73034"
+  },
+  {
+    "CVE": "CVE-2026-72898",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-72898"
+  },
+  {
+    "CVE": "CVE-2026-72867",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-72867"
+  },
+  {
+    "CVE": "CVE-2026-69251",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-69251"
+  },
+  {
+    "CVE": "CVE-2026-69085",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-69085"
+  },
+  {
+    "CVE": "CVE-2026-69083",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-69083"
+  },
+  {
+    "CVE": "CVE-2026-67208",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-67208"
+  },
+  {
+    "CVE": "CVE-2026-116779",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-116779"
+  },
+  {
+    "CVE": "CVE-2026-97359",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-97359"
+  },
+  {
+    "CVE": "CVE-2026-97229",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-97229"
+  },
+  {
+    "CVE": "CVE-2026-94169",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-94169"
+  },
+  {
+    "CVE": "CVE-2026-93674",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-93674"
+  },
+  {
+    "CVE": "CVE-2026-93616",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-93616"
+  },
+  {
+    "CVE": "CVE-2026-90898",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-90898"
+  },
+  {
+    "CVE": "CVE-2026-89026",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-89026"
+  },
+  {
+    "CVE": "CVE-2026-88062",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-88062"
+  },
+  {
+    "CVE": "CVE-2026-87902",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-87902"
+  },
+  {
+    "CVE": "CVE-2026-86426",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-86426"
+  },
+  {
+    "CVE": "CVE-2026-86218",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-86218"
+  },
+  {
+    "CVE": "CVE-2026-86207",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-86207"
+  },
+  {
+    "CVE": "CVE-2026-86206",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-86206"
+  },
+  {
+    "CVE": "CVE-2026-85714",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-85714"
+  },
+  {
+    "CVE": "CVE-2026-85706",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-85706"
+  },
+  {
+    "CVE": "CVE-2026-85688",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-85688"
+  },
+  {
+    "CVE": "CVE-2026-85595",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-85595"
+  },
+  {
+    "CVE": "CVE-2026-85097",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-85097"
+  },
+  {
+    "CVE": "CVE-2026-84434",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-84434"
+  },
+  {
+    "CVE": "CVE-2026-59707",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-59707"
+  },
+  {
+    "CVE": "CVE-2026-59726",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-59726"
+  },
+  {
+    "CVE": "CVE-2026-59774",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-59774"
+  },
+  {
+    "CVE": "CVE-2026-45051",
+    "PoC": "https://github.com/googlesky/CVE-2026-45051"
+  },
+  {
+    "CVE": "CVE-2026-126752",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-126752"
+  },
+  {
+    "CVE": "CVE-2026-100397",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-100397"
+  },
+  {
+    "CVE": "CVE-2026-60004",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-60004"
+  },
+  {
+    "CVE": "CVE-2026-99362",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-99362"
+  },
+  {
+    "CVE": "CVE-2026-90436",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-90436"
+  },
+  {
+    "CVE": "CVE-2026-77367",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-77367"
+  },
+  {
+    "CVE": "CVE-2026-73665",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-73665"
+  },
+  {
+    "CVE": "CVE-2026-129171",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-129171"
+  },
+  {
+    "CVE": "CVE-2026-125812",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-125812"
+  },
+  {
+    "CVE": "CVE-2026-119757",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-119757"
+  },
+  {
+    "CVE": "CVE-2026-107328",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-107328"
+  },
+  {
+    "CVE": "CVE-2026-133335",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-133335"
+  },
+  {
+    "CVE": "CVE-2026-123903",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-123903"
+  },
+  {
+    "CVE": "CVE-2026-104286",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-104286"
+  },
+  {
+    "CVE": "CVE-2026-83548",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-83548"
+  },
+  {
+    "CVE": "CVE-2026-127027",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-127027"
+  },
+  {
+    "CVE": "CVE-2026-56062",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-56062"
+  },
+  {
+    "CVE": "CVE-2026-125690",
+    "PoC": "https://github.com/CoreUpdate-com/CVE-2026-125690-selfassessment"
+  },
+  {
+    "CVE": "CVE-2026-56070",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-56070"
+  },
+  {
+    "CVE": "CVE-2026-56164",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-56164"
+  },
+  {
+    "CVE": "CVE-2026-56265",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-56265"
+  },
+  {
+    "CVE": "CVE-2026-142118",
+    "PoC": "https://github.com/himfatihoner/CVE-2026-142118"
+  },
+  {
+    "CVE": "CVE-2026-142119",
+    "PoC": "https://github.com/himfatihoner/CVE-2026-142119"
+  },
+  {
+    "CVE": "CVE-2026-56290",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-56290"
+  },
+  {
+    "CVE": "CVE-2026-56291",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-56291"
+  },
+  {
+    "CVE": "CVE-2026-490949",
+    "PoC": "https://github.com/SangSenimanWartefak/CVE-2026-490949"
+  },
+  {
+    "CVE": "CVE-2026-57827",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-57827"
+  },
+  {
+    "CVE": "CVE-2026-58123",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-58123"
+  },
+  {
+    "CVE": "CVE-2026-58138",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-58138"
+  },
+  {
+    "CVE": "CVE-2026-133336",
+    "PoC": "https://github.com/SangSenimanWartefak/CVE-2026-133336"
+  },
+  {
+    "CVE": "CVE-2026-58400",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-58400"
+  },
+  {
+    "CVE": "CVE-2026-58455",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-58455"
+  },
+  {
+    "CVE": "CVE-2026-58644",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-58644"
+  },
+  {
+    "CVE": "CVE-2026-59310",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-59310"
+  },
+  {
+    "CVE": "CVE-2026-59509",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-59509"
+  },
+  {
+    "CVE": "CVE-2026-106125",
+    "PoC": "https://github.com/Mushr00w/CVE-2026-106125"
+  },
+  {
+    "CVE": "CVE-2026-52806",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-52806"
+  },
+  {
+    "CVE": "CVE-2026-146825",
+    "PoC": "https://github.com/Try2Take/CVE-2026-146825"
+  },
+  {
+    "CVE": "CVE-2026-121827",
+    "PoC": "https://github.com/Hann1bl3L3ct3r/CVE-2026-121827"
+  },
+  {
+    "CVE": "CVE-2024-27840",
+    "PoC": "https://github.com/marianJeez/CVE-2024-27840"
+  },
+  {
+    "CVE": "CVE-2026-124286",
+    "PoC": "https://github.com/Quaerendir/cve-2026-124286-erlang-audit"
+  },
+  {
+    "CVE": "CVE-2026-53519",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-53519"
+  },
+  {
+    "CVE": "CVE-2026-53576",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-53576"
+  },
+  {
+    "CVE": "CVE-2026-53753",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-53753"
+  },
+  {
+    "CVE": "CVE-2026-53787",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-53787"
+  },
+  {
+    "CVE": "CVE-2021-28139",
+    "PoC": "https://github.com/guilhermefernandesk/CVE-2021-28139"
+  },
+  {
+    "CVE": "CVE-2026-53998",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-53998"
+  },
+  {
+    "CVE": "CVE-2026-54419",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-54419"
+  },
+  {
+    "CVE": "CVE-2026-103085",
+    "PoC": "https://github.com/pjdelgadov/CVE-2026-103085-Jirafeau"
+  },
+  {
+    "CVE": "CVE-2026-144503",
+    "PoC": "https://github.com/pjdelgadov/CVE-2026-144503-Jirafeau"
+  },
+  {
+    "CVE": "CVE-2026-54617",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-54617"
+  },
+  {
+    "CVE": "CVE-2026-54836",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-54836"
+  },
+  {
+    "CVE": "CVE-2026-55040",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-55040"
+  },
+  {
+    "CVE": "CVE-2026-143532",
+    "PoC": "https://github.com/suominen/CVE-2026-143532"
+  },
+  {
+    "CVE": "CVE-2026-104088",
+    "PoC": "https://github.com/googlesky/CVE-2026-104088"
+  },
+  {
+    "CVE": "CVE-2026-145693",
+    "PoC": "https://github.com/ubitquity/cve-2026-145693-exchange-virtual-patch"
+  },
+  {
+    "CVE": "CVE-2026-49352",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-49352"
+  },
+  {
+    "CVE": "CVE-2026-137330",
+    "PoC": "https://github.com/JohnFelixx/CVE-2026-137330-MASS"
+  },
+  {
+    "CVE": "CVE-2026-49777",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-49777"
+  },
+  {
+    "CVE": "CVE-2026-64854",
+    "PoC": "https://github.com/googlesky/CVE-2026-64854"
+  },
+  {
+    "CVE": "CVE-2026-49869",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-49869"
+  },
+  {
+    "CVE": "CVE-2026-143147",
+    "PoC": "https://github.com/tsalulsatou/CVE-2026-143147"
+  },
+  {
+    "CVE": "CVE-2026-143147",
+    "PoC": "https://github.com/tsalulsatou/CVE-2026-143147-poc"
+  },
+  {
+    "CVE": "CVE-2026-49952",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-49952"
+  },
+  {
+    "CVE": "CVE-2026-50751",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-50751"
+  },
+  {
+    "CVE": "CVE-2026-98260",
+    "PoC": "https://github.com/YOUIMARK/cve-2026-98260-vivo-x100s-temproot"
+  },
+  {
+    "CVE": "CVE-2026-52824",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-52824"
+  },
+  {
+    "CVE": "CVE-2026-78006",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-78006"
+  },
+  {
+    "CVE": "CVE-2026-56291",
+    "PoC": "https://github.com/SangSenimanWartefak/CVE-2026-56291"
+  },
+  {
+    "CVE": "CVE-2026-80325",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-80325"
+  },
+  {
+    "CVE": "CVE-2026-143147",
+    "PoC": "https://github.com/ZakhiyahSatou/CVE-2026-143147-PoC"
+  },
+  {
+    "CVE": "CVE-2021-44228",
+    "PoC": "https://github.com/0xExposed/CVE-2021-44228"
+  },
+  {
+    "CVE": "CVE-2026-49980",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-49980"
+  },
+  {
+    "CVE": "CVE-2026-50160",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-50160"
+  },
+  {
+    "CVE": "CVE-2026-50522",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-50522"
+  },
+  {
+    "CVE": "CVE-2026-52715",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-52715"
+  },
+  {
     "CVE": "CVE-2026-64883",
     "PoC": "https://github.com/Oramkz/CVE-2026-64883"
   },
