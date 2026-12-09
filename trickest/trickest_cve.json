@@ -120401,6 +120401,10 @@
   },
   {
     "CVE": "CVE-2013-0166",
+    "PoC": "http://git.openssl.org/gitweb/?p=openssl.git%3Ba=commit%3Bh=66e8211c0b1347970096e04b18aa52567c325200"
+  },
+  {
+    "CVE": "CVE-2013-0166",
     "PoC": "https://support.hpe.com/hpsc/doc/public/display?docLocale=en_US&docId=emr_na-c03883001"
   },
   {
@@ -942412,6 +942416,10 @@
     "PoC": "https://wpscan.com/vulnerability/0e5f5730-167d-4853-a764-bb9e3d62fdc4/"
   },
   {
+    "CVE": "CVE-2026-126850",
+    "PoC": "https://issues.chromium.org/issues/580853808"
+  },
+  {
     "CVE": "CVE-2026-126851",
     "PoC": "https://issues.chromium.org/issues/574792758"
   },
@@ -947214,6 +947222,10 @@
   {
     "CVE": "CVE-2026-129297",
     "PoC": "https://github.com/SpamScope/mail-parser/security/advisories/GHSA-72px-j8gh-p79x"
+  },
+  {
+    "CVE": "CVE-2026-129298",
+    "PoC": "https://github.com/ihor-sokoliuk/mcp-searxng/security/advisories/GHSA-hjwh-xvfw-qrwj"
   },
   {
     "CVE": "CVE-2026-129299",
@@ -972280,6 +972292,14 @@
     "PoC": "https://issues.chromium.org/issues/501623322"
   },
   {
+    "CVE": "CVE-2026-138024",
+    "PoC": "https://gitlab.eclipse.org/security/vulnerability-reports/-/work_items/628"
+  },
+  {
+    "CVE": "CVE-2026-138025",
+    "PoC": "https://gitlab.eclipse.org/security/vulnerability-reports/-/work_items/927"
+  },
+  {
     "CVE": "CVE-2026-138026",
     "PoC": "https://github.com/CryptoAPIs-io/cryptoapis-mcp-address-history/blob/41bc11b5d629132ec3aec722eef1bbc023e56a27/src/cli.ts#L22"
   },
@@ -977904,6 +977924,14 @@
     "PoC": "https://github.com/eclipse-basyx/basyx-go-components/releases/tag/v1.1.6"
   },
   {
+    "CVE": "CVE-2026-141127",
+    "PoC": "https://cna.erlef.org/cves/CVE-2026-141127.html"
+  },
+  {
+    "CVE": "CVE-2026-141127",
+    "PoC": "https://osv.dev/vulnerability/EEF-CVE-2026-141127"
+  },
+  {
     "CVE": "CVE-2026-141173",
     "PoC": "https://www.first.org/cvss/calculator/3.1"
   },
@@ -978530,6 +978558,10 @@
   {
     "CVE": "CVE-2026-141372",
     "PoC": "https://github.com/CuriosidadesDeHackers/TheHackersLabs-Academy/commit/52e19779274678b95945517dc11b73dfc4436257"
+  },
+  {
+    "CVE": "CVE-2026-141398",
+    "PoC": "https://github.com/CarbonPHP/carbon/security/advisories/GHSA-2v85-79j8-g549"
   },
   {
     "CVE": "CVE-2026-1414",
@@ -982604,6 +982636,10 @@
     "PoC": "https://github.com/Automattic/mongoose/security/advisories/GHSA-xfcm-rmv3-crmq"
   },
   {
+    "CVE": "CVE-2026-142597",
+    "PoC": "https://github.com/Automattic/mongoose/security/advisories/GHSA-5554-xpxf-j3jr"
+  },
+  {
     "CVE": "CVE-2026-142608",
     "PoC": "https://github.com/Automattic/mongoose/commit/61d7d7829716d4728d250aa0f0c712f318cf2aad"
   },
@@ -983576,6 +983612,22 @@
     "PoC": "https://wpscan.com/vulnerability/9ddd1628-0b06-461b-8a5f-ba977f83fa7f/"
   },
   {
+    "CVE": "CVE-2026-143532",
+    "PoC": "http://www.openwall.com/lists/oss-security/2026/12/07/3"
+  },
+  {
+    "CVE": "CVE-2026-143532",
+    "PoC": "https://agus.red/writeups/tcp-port-hijack/"
+  },
+  {
+    "CVE": "CVE-2026-143532",
+    "PoC": "https://kimmo.cloud/CVE-2026-143532/"
+  },
+  {
+    "CVE": "CVE-2026-143532",
+    "PoC": "https://news.ycombinator.com/item?id=50800677"
+  },
+  {
     "CVE": "CVE-2026-14355",
     "PoC": "https://github.com/php/php-src/security/advisories/GHSA-7jrw-539f-x6vr"
   },
@@ -984430,6 +984482,10 @@
   {
     "CVE": "CVE-2026-144295",
     "PoC": "https://github.com/faye/websocket-driver-node/security/advisories/GHSA-x2cx-5r9c-953q"
+  },
+  {
+    "CVE": "CVE-2026-144296",
+    "PoC": "https://jira.xwiki.org/browse/XWIKI-24227"
   },
   {
     "CVE": "CVE-2026-1443",
@@ -988364,6 +988420,10 @@
     "PoC": "https://github.com/guzzle/guzzle/security/advisories/GHSA-gqx6-m769-3x35"
   },
   {
+    "CVE": "CVE-2026-145098",
+    "PoC": "https://github.com/ALGEBRA10/submit/issues/1"
+  },
+  {
     "CVE": "CVE-2026-145143",
     "PoC": "https://github.com/chainguard-dev/melange/security/advisories/GHSA-mwc9-vc42-cgjj"
   },
@@ -989972,6 +990032,10 @@
     "PoC": "https://wpscan.com/vulnerability/7673862c-b37c-4c7e-af3f-c32cbd2deb23/"
   },
   {
+    "CVE": "CVE-2026-145563",
+    "PoC": "https://github.com/javers/javers/security/advisories/GHSA-w3gf-93p4-vvhx"
+  },
+  {
     "CVE": "CVE-2026-145564",
     "PoC": "https://github.com/classgraph/classgraph/security/advisories/GHSA-vxq2-2gjm-4369"
   },
@@ -989988,12 +990052,20 @@
     "PoC": "https://github.com/copier-org/copier/security/advisories/GHSA-rg63-g45r-jc58"
   },
   {
+    "CVE": "CVE-2026-145572",
+    "PoC": "https://github.com/verbb/formie/security/advisories/GHSA-g66r-rqjj-3fr2"
+  },
+  {
     "CVE": "CVE-2026-145574",
     "PoC": "https://github.com/foxcpp/maddy/security/advisories/GHSA-88mq-x5xv-cmrh"
   },
   {
     "CVE": "CVE-2026-145575",
     "PoC": "https://github.com/haxtheweb/issues/security/advisories/GHSA-2v95-f3j5-3cpp"
+  },
+  {
+    "CVE": "CVE-2026-145576",
+    "PoC": "https://github.com/Rat5ak/sqlite-zipfile-nul-infoleak"
   },
   {
     "CVE": "CVE-2026-145576",
@@ -990020,8 +990092,20 @@
     "PoC": "https://wpscan.com/vulnerability/217303f4-4363-46f6-8aee-8e0c1aedc271/"
   },
   {
+    "CVE": "CVE-2026-145580",
+    "PoC": "https://github.com/Finsys/dockhand/security/advisories/GHSA-m325-jpjj-xwrw"
+  },
+  {
+    "CVE": "CVE-2026-145581",
+    "PoC": "https://github.com/Finsys/dockhand/security/advisories/GHSA-8mxv-qwjg-g2vc"
+  },
+  {
     "CVE": "CVE-2026-145583",
     "PoC": "https://github.com/unclecode/crawl4ai/security/advisories/GHSA-2prc-jrcf-ccrm"
+  },
+  {
+    "CVE": "CVE-2026-145584",
+    "PoC": "https://github.com/unclecode/crawl4ai/security/advisories/GHSA-363x-fqh9-cvp2"
   },
   {
     "CVE": "CVE-2026-145585",
@@ -990030,6 +990114,10 @@
   {
     "CVE": "CVE-2026-145586",
     "PoC": "https://github.com/unclecode/crawl4ai/security/advisories/GHSA-x4gh-gvcx-p9gp"
+  },
+  {
+    "CVE": "CVE-2026-145588",
+    "PoC": "https://github.com/unclecode/crawl4ai/security/advisories/GHSA-jfhw-vrxg-wpcw"
   },
   {
     "CVE": "CVE-2026-145589",
@@ -990042,6 +990130,10 @@
   {
     "CVE": "CVE-2026-145590",
     "PoC": "https://github.com/unclecode/crawl4ai/security/advisories/GHSA-8696-2734-9jqw"
+  },
+  {
+    "CVE": "CVE-2026-145591",
+    "PoC": "https://github.com/unclecode/crawl4ai/security/advisories/GHSA-9xxj-3r64-qw54"
   },
   {
     "CVE": "CVE-2026-145592",
@@ -990064,6 +990156,14 @@
     "PoC": "https://github.com/siyuan-note/siyuan/security/advisories/GHSA-3j4g-jq7g-g62g"
   },
   {
+    "CVE": "CVE-2026-145598",
+    "PoC": "https://github.com/siyuan-note/siyuan/security/advisories/GHSA-4gf7-7xr2-c929"
+  },
+  {
+    "CVE": "CVE-2026-145599",
+    "PoC": "https://github.com/siyuan-note/siyuan/security/advisories/GHSA-7734-j2w7-9xwf"
+  },
+  {
     "CVE": "CVE-2026-1456",
     "PoC": "https://gitlab.com/gitlab-org/gitlab/-/issues/587688"
   },
@@ -990080,6 +990180,10 @@
     "PoC": "https://github.com/siyuan-note/siyuan/security/advisories/GHSA-xgp3-vcqp-h2x4"
   },
   {
+    "CVE": "CVE-2026-145602",
+    "PoC": "https://github.com/siyuan-note/siyuan/security/advisories/GHSA-w76m-fh7h-34m6"
+  },
+  {
     "CVE": "CVE-2026-145603",
     "PoC": "https://github.com/guzzle/guzzle/security/advisories/GHSA-q8h8-pjjq-cq2h"
   },
@@ -990092,12 +990196,28 @@
     "PoC": "https://github.com/Project-MONAI/MONAI/security/advisories/GHSA-f45g-w7qf-g6cv"
   },
   {
+    "CVE": "CVE-2026-145609",
+    "PoC": "https://github.com/Project-MONAI/MONAI/security/advisories/GHSA-95v4-gm26-h6xf"
+  },
+  {
     "CVE": "CVE-2026-14561",
     "PoC": "https://wpscan.com/vulnerability/4025601f-ed33-4772-b716-a9979830e10d/"
   },
   {
+    "CVE": "CVE-2026-145610",
+    "PoC": "https://github.com/Project-MONAI/MONAI/security/advisories/GHSA-8wp8-g6wq-2m6r"
+  },
+  {
+    "CVE": "CVE-2026-145611",
+    "PoC": "https://github.com/Project-MONAI/MONAI/security/advisories/GHSA-jx6w-46x8-v3r5"
+  },
+  {
     "CVE": "CVE-2026-145612",
     "PoC": "https://github.com/Project-MONAI/MONAI/security/advisories/GHSA-9hf8-cr88-f7wg"
+  },
+  {
+    "CVE": "CVE-2026-145614",
+    "PoC": "https://github.com/Project-MONAI/MONAI/security/advisories/GHSA-4724-w94g-2rfp"
   },
   {
     "CVE": "CVE-2026-145615",
@@ -990132,6 +990252,14 @@
     "PoC": "https://github.com/grokability/snipe-it/security/advisories/GHSA-6hxf-hqrc-wfrp"
   },
   {
+    "CVE": "CVE-2026-145625",
+    "PoC": "https://github.com/grokability/snipe-it/security/advisories/GHSA-xwf8-rj39-5q7q"
+  },
+  {
+    "CVE": "CVE-2026-145626",
+    "PoC": "https://github.com/grokability/snipe-it/security/advisories/GHSA-wwp4-qx8p-62g8"
+  },
+  {
     "CVE": "CVE-2026-145627",
     "PoC": "https://github.com/grokability/snipe-it/commit/2358a8b0adf3c615ddfe3e7cbc70f98e130c38af"
   },
@@ -990142,6 +990270,10 @@
   {
     "CVE": "CVE-2026-145628",
     "PoC": "https://github.com/grokability/snipe-it/security/advisories/GHSA-m647-5cjf-gf92"
+  },
+  {
+    "CVE": "CVE-2026-145629",
+    "PoC": "https://github.com/grokability/snipe-it/security/advisories/GHSA-r25g-f428-466r"
   },
   {
     "CVE": "CVE-2026-14563",
@@ -990172,6 +990304,10 @@
     "PoC": "https://github.com/grokability/snipe-it/security/advisories/GHSA-5cw9-j8wx-56fv"
   },
   {
+    "CVE": "CVE-2026-145638",
+    "PoC": "https://github.com/grokability/snipe-it/security/advisories/GHSA-ggx3-23mh-96xr"
+  },
+  {
     "CVE": "CVE-2026-145640",
     "PoC": "https://github.com/grokability/snipe-it/security/advisories/GHSA-xq76-w3x8-7fgf"
   },
@@ -990188,12 +990324,24 @@
     "PoC": "https://github.com/grokability/snipe-it/security/advisories/GHSA-cf5r-v839-wvv2"
   },
   {
+    "CVE": "CVE-2026-145645",
+    "PoC": "https://github.com/grokability/snipe-it/security/advisories/GHSA-j68f-7x7h-hh95"
+  },
+  {
+    "CVE": "CVE-2026-145647",
+    "PoC": "https://github.com/grokability/snipe-it/security/advisories/GHSA-rjmr-33xf-g87f"
+  },
+  {
     "CVE": "CVE-2026-145648",
     "PoC": "https://github.com/grokability/snipe-it/security/advisories/GHSA-mch3-g6rh-gj22"
   },
   {
     "CVE": "CVE-2026-14565",
     "PoC": "https://wpscan.com/vulnerability/613e5421-9da5-408a-b35d-b0def567e8db/"
+  },
+  {
+    "CVE": "CVE-2026-145650",
+    "PoC": "https://github.com/pnpm/pnpm/security/advisories/GHSA-jg5c-8mvg-5wph"
   },
   {
     "CVE": "CVE-2026-14566",
@@ -990218,6 +990366,10 @@
   {
     "CVE": "CVE-2026-145665",
     "PoC": "https://github.com/pyload/pyload/security/advisories/GHSA-f57j-pgw5-f4p8"
+  },
+  {
+    "CVE": "CVE-2026-145666",
+    "PoC": "https://github.com/pyload/pyload/security/advisories/GHSA-r7g6-cg3j-rmc2"
   },
   {
     "CVE": "CVE-2026-145667",
@@ -990252,6 +990404,14 @@
     "PoC": "https://gitlab.eclipse.org/security/vulnerability-reports/-/work_items/567"
   },
   {
+    "CVE": "CVE-2026-145766",
+    "PoC": "https://github.com/jobic10/student-management-using-django/issues/18"
+  },
+  {
+    "CVE": "CVE-2026-145766",
+    "PoC": "https://github.com/jobic10/student-management-using-django/pull/21"
+  },
+  {
     "CVE": "CVE-2026-145773",
     "PoC": "https://github.com/raysan5/raylib/issues/6406"
   },
@@ -990270,6 +990430,10 @@
   {
     "CVE": "CVE-2026-1458",
     "PoC": "https://gitlab.com/gitlab-org/gitlab/-/issues/587698"
+  },
+  {
+    "CVE": "CVE-2026-145800",
+    "PoC": "https://github.com/cminyard/gensio/security/advisories/GHSA-9r8p-38wq-wh48"
   },
   {
     "CVE": "CVE-2026-145801",
@@ -990304,6 +990468,10 @@
     "PoC": "https://www.vulncheck.com/advisories/contrast-through-1.28.1-attestation-evidence-not-bound-to-tls-handshake"
   },
   {
+    "CVE": "CVE-2026-145863",
+    "PoC": "https://github.com/shangyuan0818/Submit/issues/3"
+  },
+  {
     "CVE": "CVE-2026-145865",
     "PoC": "https://github.com/eosphoros-ai/DB-GPT/issues/3391"
   },
@@ -990320,6 +990488,14 @@
     "PoC": "https://github.com/eosphoros-ai/DB-GPT/issues/3393"
   },
   {
+    "CVE": "CVE-2026-145868",
+    "PoC": "https://github.com/qwer1230011107/vuldb-reports/blob/main/brpms/01-%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E5%88%A0%E9%99%A4.md"
+  },
+  {
+    "CVE": "CVE-2026-145869",
+    "PoC": "https://github.com/chenjack1234/submit/issues/1"
+  },
+  {
     "CVE": "CVE-2026-145870",
     "PoC": "https://github.com/shangyuan0818/Submit/issues/5"
   },
@@ -990328,8 +990504,24 @@
     "PoC": "https://github.com/Chauncy-lab/my_cve/blob/main/02_TOTOLINK-LR350_setModemImei-injection.md"
   },
   {
+    "CVE": "CVE-2026-145876",
+    "PoC": "https://github.com/Chauncy-lab/my_cve/blob/main/03_DIR-842R5_anweb-import-dos.md"
+  },
+  {
+    "CVE": "CVE-2026-145879",
+    "PoC": "https://github.com/ngzxing/IntellectKindergarten_Managamenet_System/issues/2"
+  },
+  {
     "CVE": "CVE-2026-145880",
     "PoC": "https://github.com/qwer1230011107/vuldb-reports/blob/main/cet-tally/01-%E5%AD%98%E5%82%A8XSS-color.md"
+  },
+  {
+    "CVE": "CVE-2026-145881",
+    "PoC": "https://github.com/qwer1230011107/vuldb-reports/blob/main/student-grading/02-SQLdump%E6%9A%B4%E9%9C%B2.md"
+  },
+  {
+    "CVE": "CVE-2026-145882",
+    "PoC": "https://github.com/Zhouc02/PHP_Library_Management_System/issues/1"
   },
   {
     "CVE": "CVE-2026-145883",
@@ -990648,6 +990840,10 @@
     "PoC": "https://github.com/chaterm/Chaterm/security/advisories/GHSA-65jj-jxhx-pr39"
   },
   {
+    "CVE": "CVE-2026-146397",
+    "PoC": "https://github.com/chaterm/Chaterm/security/advisories/GHSA-8w3p-6chj-m67q"
+  },
+  {
     "CVE": "CVE-2026-1464",
     "PoC": "https://github.com/MuntashirAkon/AppManager/pull/1598"
   },
@@ -990748,6 +990944,18 @@
     "PoC": "https://github.com/zzzxc643/CVE1/blob/main/assessment/vul5.md"
   },
   {
+    "CVE": "CVE-2026-146575",
+    "PoC": "https://github.com/ellite/Wallos/security/advisories/GHSA-cxr3-f8r6-84g4"
+  },
+  {
+    "CVE": "CVE-2026-146576",
+    "PoC": "https://github.com/teelur/budget-board/security/advisories/GHSA-fpph-9c8p-cf2g"
+  },
+  {
+    "CVE": "CVE-2026-146578",
+    "PoC": "https://github.com/buggregator/trap/security/advisories/GHSA-8jcc-xfmx-f6xx"
+  },
+  {
     "CVE": "CVE-2026-14658",
     "PoC": "https://github.com/zzzxc643/CVE1/blob/main/assessment/vul6.md"
   },
@@ -990756,8 +990964,124 @@
     "PoC": "https://github.com/ltranquility/vuln_submit/issues/21"
   },
   {
+    "CVE": "CVE-2026-146593",
+    "PoC": "https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-rhf8-6ghx-jf25"
+  },
+  {
+    "CVE": "CVE-2026-146594",
+    "PoC": "https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-8g85-3hj3-97rg"
+  },
+  {
+    "CVE": "CVE-2026-146596",
+    "PoC": "https://github.com/chaterm/Chaterm/security/advisories/GHSA-85fw-rp5j-vgvp"
+  },
+  {
+    "CVE": "CVE-2026-146597",
+    "PoC": "https://github.com/warp-tech/warpgate/security/advisories/GHSA-r86f-pgmf-4c7f"
+  },
+  {
+    "CVE": "CVE-2026-146598",
+    "PoC": "https://github.com/warp-tech/warpgate/security/advisories/GHSA-q59c-j6jj-x756"
+  },
+  {
+    "CVE": "CVE-2026-146599",
+    "PoC": "https://github.com/warp-tech/warpgate/security/advisories/GHSA-jw77-g2vh-4p4r"
+  },
+  {
     "CVE": "CVE-2026-14660",
     "PoC": "https://github.com/aiyuyuyu/cve/blob/main/job_portal_sql.md"
+  },
+  {
+    "CVE": "CVE-2026-146600",
+    "PoC": "https://github.com/warp-tech/warpgate/security/advisories/GHSA-687f-c4c8-7hh9"
+  },
+  {
+    "CVE": "CVE-2026-146607",
+    "PoC": "https://vul.yulun.ac.cn/20261119/skillhub/"
+  },
+  {
+    "CVE": "CVE-2026-146608",
+    "PoC": "https://vul.yulun.ac.cn/20261119/dootask/"
+  },
+  {
+    "CVE": "CVE-2026-146609",
+    "PoC": "https://vul.yulun.ac.cn/20261119/dootask/"
+  },
+  {
+    "CVE": "CVE-2026-146610",
+    "PoC": "https://vul.yulun.ac.cn/20261119/dootask/"
+  },
+  {
+    "CVE": "CVE-2026-146611",
+    "PoC": "https://vul.yulun.ac.cn/20261119/dootask/"
+  },
+  {
+    "CVE": "CVE-2026-146612",
+    "PoC": "https://vul.yulun.ac.cn/20261119/dootask/"
+  },
+  {
+    "CVE": "CVE-2026-146613",
+    "PoC": "https://vul.yulun.ac.cn/20261119/dootask/"
+  },
+  {
+    "CVE": "CVE-2026-146614",
+    "PoC": "https://vul.yulun.ac.cn/20261119/dootask/"
+  },
+  {
+    "CVE": "CVE-2026-146630",
+    "PoC": "https://vulnerability.circl.lu/disclosure/e09bbc44-cd54-4372-884d-feb1fa7801c5"
+  },
+  {
+    "CVE": "CVE-2026-146655",
+    "PoC": "https://github.com/gramps-project/gramps-web-api/issues/957"
+  },
+  {
+    "CVE": "CVE-2026-146656",
+    "PoC": "https://github.com/steipete/CodexBar/issues/3205"
+  },
+  {
+    "CVE": "CVE-2026-146658",
+    "PoC": "https://github.com/Anionex/banana-slides/issues/590"
+  },
+  {
+    "CVE": "CVE-2026-146660",
+    "PoC": "https://github.com/cogent3/cogent3/issues/2838"
+  },
+  {
+    "CVE": "CVE-2026-146661",
+    "PoC": "https://github.com/mdicio/chessimg2pos/commit/a5e66534304f881d366e87ee3cb47c7a8eacf6ba"
+  },
+  {
+    "CVE": "CVE-2026-146661",
+    "PoC": "https://github.com/mdicio/chessimg2pos/issues/2"
+  },
+  {
+    "CVE": "CVE-2026-146662",
+    "PoC": "https://github.com/danielhrisca/asammdf/issues/1356"
+  },
+  {
+    "CVE": "CVE-2026-146692",
+    "PoC": "https://github.com/eosphoros-ai/DB-GPT/issues/3399"
+  },
+  {
+    "CVE": "CVE-2026-146697",
+    "PoC": "https://github.com/EKKOLearnAI/ekko-studio/issues/3811"
+  },
+  {
+    "CVE": "CVE-2026-146733",
+    "PoC": "https://github.com/wudipjq/my_vuln/blob/main/D-Link9/vuln_182/182.md"
+  },
+  {
+    "CVE": "CVE-2026-146750",
+    "PoC": "https://mobeta.fr/blog/pre-auth-rce-sur-guppy-cms/"
+  },
+  {
+    "CVE": "CVE-2026-146751",
+    "PoC": "https://mobeta.fr/blog/pre-auth-rce-sur-guppy-cms/"
+  },
+  {
+    "CVE": "CVE-2026-146753",
+    "PoC": "https://github.com/jgraph/drawio/security/advisories/GHSA-34m6-jq4j-m83m"
   },
   {
     "CVE": "CVE-2026-14682",
@@ -990766,6 +991090,10 @@
   {
     "CVE": "CVE-2026-14682",
     "PoC": "https://github.com/bcgit/bc-java/wiki/CVE%E2%80%902026%E2%80%9014682"
+  },
+  {
+    "CVE": "CVE-2026-146824",
+    "PoC": "https://github.com/Konstanty/libmodplug/pull/116"
   },
   {
     "CVE": "CVE-2026-14683",
@@ -990942,6 +991270,10 @@
   {
     "CVE": "CVE-2026-14714",
     "PoC": "https://github.com/zhayujie/CowAgent/releases/tag/2.1.1"
+  },
+  {
+    "CVE": "CVE-2026-147156",
+    "PoC": "https://jira.xwiki.org/browse/XWIKI-24298"
   },
   {
     "CVE": "CVE-2026-14716",
@@ -998962,6 +999294,10 @@
   {
     "CVE": "CVE-2026-17897",
     "PoC": "https://issues.chromium.org/issues/527665262"
+  },
+  {
+    "CVE": "CVE-2026-1791",
+    "PoC": "https://www.hillstonenet.com.cn/security-notification/2025/12/08/wgscld/"
   },
   {
     "CVE": "CVE-2026-17980",
@@ -1145964,6 +1146300,10 @@
     "PoC": "https://github.com/designcomputer/mysql_mcp_server/security/advisories/GHSA-rqfv-2mw9-78g2"
   },
   {
+    "CVE": "CVE-2026-59972",
+    "PoC": "https://github.com/ZJONSSON/node-unzipper/security/advisories/GHSA-2756-j7rr-9464"
+  },
+  {
     "CVE": "CVE-2026-59973",
     "PoC": "https://github.com/agentfront/frontmcp/commit/96a78eaa5c6c4bc51cced557d83d1a03344cb03d"
   },
@@ -1153504,6 +1153844,10 @@
     "PoC": "https://github.com/TandoorRecipes/recipes/security/advisories/GHSA-wjf3-fq5w-7j7w"
   },
   {
+    "CVE": "CVE-2026-61727",
+    "PoC": "https://github.com/jonwiggins/xmloxide/security/advisories/GHSA-7jmw-29gc-ffx4"
+  },
+  {
     "CVE": "CVE-2026-61728",
     "PoC": "https://github.com/socfortress/CoPilot/commit/461e8f84794aee8ada588de3bad79430dc9f4f3d"
   },
@@ -1158378,6 +1158722,10 @@
   {
     "CVE": "CVE-2026-6297",
     "PoC": "https://issues.chromium.org/issues/493628982"
+  },
+  {
+    "CVE": "CVE-2026-62970",
+    "PoC": "https://github.com/cbcoutinho/nextcloud-mcp-server/security/advisories/GHSA-x88r-fhx7-52h6"
   },
   {
     "CVE": "CVE-2026-62971",
@@ -1170518,6 +1170866,14 @@
   {
     "CVE": "CVE-2026-67531",
     "PoC": "https://github.com/agentfront/frontmcp/security/advisories/GHSA-mp29-fxh8-92px"
+  },
+  {
+    "CVE": "CVE-2026-67533",
+    "PoC": "https://github.com/agentfront/frontmcp/security/advisories/GHSA-8q49-2h5h-434x"
+  },
+  {
+    "CVE": "CVE-2026-67534",
+    "PoC": "https://github.com/agentfront/frontmcp/security/advisories/GHSA-h8wf-g76c-wjwg"
   },
   {
     "CVE": "CVE-2026-67540",
@@ -1198760,6 +1199116,10 @@
     "PoC": "https://github.com/Dicklesworthstone/destructive_command_guard/security/advisories/GHSA-4cfr-w3v5-w5j5"
   },
   {
+    "CVE": "CVE-2026-77475",
+    "PoC": "https://github.com/dromara/MaxKey/security/advisories/GHSA-2w2v-jphx-727v"
+  },
+  {
     "CVE": "CVE-2026-77507",
     "PoC": "https://github.com/WeblateOrg/weblate/commit/9bcccfd3a38eea6ebffce582222cd5eac3aa3642"
   },
@@ -1207218,6 +1207578,10 @@
   {
     "CVE": "CVE-2026-81491",
     "PoC": "http://github.com/boxpositron/with-context-mcp/issues/2"
+  },
+  {
+    "CVE": "CVE-2026-81492",
+    "PoC": "https://github.com/nyaruka/phonenumbers/security/advisories/GHSA-4h7c-rcfg-mqmw"
   },
   {
     "CVE": "CVE-2026-81499",
