@@ -1,5 +1,393 @@
 [
   {
+    "CVE": "CVE-2026-105519",
+    "PoC": "https://github.com/cyberok-org/CVE-2026-105519"
+  },
+  {
+    "CVE": "CVE-2026-142748",
+    "PoC": "https://github.com/Eyoab79/Exploit-NemesIIS-CVE-2026-142748-Prevented-by-Cortex-XDR"
+  },
+  {
+    "CVE": "CVE-2026-125812",
+    "PoC": "https://github.com/hashgraph-online/cve-2026-125812-wp-rocket-rce"
+  },
+  {
+    "CVE": "CVE-2026-142748",
+    "PoC": "https://github.com/hashgraph-online/cve-2026-142748-nemesiis-iis-rce"
+  },
+  {
+    "CVE": "CVE-2026-147577",
+    "PoC": "https://github.com/hashgraph-online/cve-2026-147577-fortimanager-auth-bypass"
+  },
+  {
+    "CVE": "CVE-2026-143204",
+    "PoC": "https://github.com/hashgraph-online/cve-2026-143204-linux-kernel-use-after-rebirth"
+  },
+  {
+    "CVE": "CVE-2026-142383",
+    "PoC": "https://github.com/hashgraph-online/cve-2026-142383-fortiweb-auth-bypass"
+  },
+  {
+    "CVE": "CVE-2026-140097",
+    "PoC": "https://github.com/hashgraph-online/cve-2026-140097-vite-dev-server-rce"
+  },
+  {
+    "CVE": "CVE-2026-105519",
+    "PoC": "https://github.com/hashgraph-online/cve-2026-105519-iis-forms-auth-bypass"
+  },
+  {
+    "CVE": "CVE-2026-0342",
+    "PoC": "https://github.com/hashgraph-online/cve-2026-0342-pan-os-saml"
+  },
+  {
+    "CVE": "CVE-2026-125690",
+    "PoC": "https://github.com/hashgraph-online/cve-2026-125690-teamviewer-rce"
+  },
+  {
+    "CVE": "CVE-2026-145693",
+    "PoC": "https://github.com/hashgraph-online/cve-2026-145693-exchange-owa"
+  },
+  {
+    "CVE": "CVE-2026-109379",
+    "PoC": "https://github.com/nicolasdeleville-netizen/CVE-2026-109379-PoC"
+  },
+  {
+    "CVE": "CVE-2026-147577",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-147577"
+  },
+  {
+    "CVE": "CVE-2026-142748",
+    "PoC": "https://github.com/D1SS0WN/CVE-2026-142748-NemesIIS-Threat-Hunting"
+  },
+  {
+    "CVE": "CVE-2026-133326",
+    "PoC": "https://github.com/hashgraph-online/cve-2026-133326-fastify-disconnect-auth-bypass"
+  },
+  {
+    "CVE": "CVE-2026-139281",
+    "PoC": "https://github.com/muba76ma/cve-2026-139281-linux-ipv6-firewall-bypass"
+  },
+  {
+    "CVE": "CVE-2026-149213",
+    "PoC": "https://github.com/hashgraph-online/cve-2026-149213-webmin-extauth-bypass"
+  },
+  {
+    "CVE": "CVE-2026-149483",
+    "PoC": "https://github.com/hashgraph-online/cve-2026-149483-reposilite-ldap-bypass"
+  },
+  {
+    "CVE": "CVE-2026-142748",
+    "PoC": "https://github.com/Iaramsri/NemesIIS-CVE-2026-142748"
+  },
+  {
+    "CVE": "CVE-2026-145892",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-145892"
+  },
+  {
+    "CVE": "CVE-2026-146677",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-146677"
+  },
+  {
+    "CVE": "CVE-2026-77402",
+    "PoC": "https://github.com/googlesky/CVE-2026-77402"
+  },
+  {
+    "CVE": "CVE-2026-150136",
+    "PoC": "https://github.com/D7EAD/CVE-2026-150136"
+  },
+  {
+    "CVE": "CVE-2026-150137",
+    "PoC": "https://github.com/D7EAD/CVE-2026-150137"
+  },
+  {
+    "CVE": "CVE-2026-105519",
+    "PoC": "https://github.com/qob4twqifet421qj0/cve-2026-105519"
+  },
+  {
+    "CVE": "CVE-2026-105519",
+    "PoC": "https://github.com/cve-2026-105519/cve-2026-105519"
+  },
+  {
+    "CVE": "CVE-2007-2447",
+    "PoC": "https://github.com/JamariTorian/Samba-Vulnerability-Assessment-and-Security-Remediation-CVE-2007-2447"
+  },
+  {
+    "CVE": "CVE-2025-2747",
+    "PoC": "https://github.com/Jonathan1010/CVE-2025-2747"
+  },
+  {
+    "CVE": "CVE-2026-142748",
+    "PoC": "https://github.com/null-wraith/CVE-2026-142748-Exploit"
+  },
+  {
+    "CVE": "CVE-2026-131530",
+    "PoC": "https://github.com/dinosn/CVE-2026-131530"
+  },
+  {
+    "CVE": "CVE-2025-2746",
+    "PoC": "https://github.com/Jonathan1010/CVE-2025-2746"
+  },
+  {
+    "CVE": "CVE-2026-142748",
+    "PoC": "https://github.com/ZSHYSRC/POC_CVE-2026-142748"
+  },
+  {
+    "CVE": "CVE-2026-142748",
+    "PoC": "https://github.com/ZSHYSRC/CVE-2026-142748_GUI"
+  },
+  {
+    "CVE": "CVE-2025-27223",
+    "PoC": "https://github.com/Jonathan1010/CVE-2025-27223"
+  },
+  {
+    "CVE": "CVE-2026-107508",
+    "PoC": "https://github.com/Makr0x111/CVE-2026-107508-nuclei-template"
+  },
+  {
+    "CVE": "CVE-2026-145705",
+    "PoC": "https://github.com/kasem545/IIS2Bleed-CVE-2026-145705"
+  },
+  {
+    "CVE": "CVE-2026-142685",
+    "PoC": "https://github.com/Nxploited/CVE-2026-142685"
+  },
+  {
+    "CVE": "CVE-2026-142640",
+    "PoC": "https://github.com/Nxploited/CVE-2026-142640"
+  },
+  {
+    "CVE": "CVE-2026-145791",
+    "PoC": "https://github.com/hashgraph-online/cve-2026-145791-pgadmin-restore"
+  },
+  {
+    "CVE": "CVE-2026-55756",
+    "PoC": "https://github.com/hashgraph-online/cve-2026-55756-aerospike-udf-rce"
+  },
+  {
+    "CVE": "CVE-2026-149920",
+    "PoC": "https://github.com/hashgraph-online/cve-2026-149920-craft-cms-graphql-sqli"
+  },
+  {
+    "CVE": "CVE-2026-120972",
+    "PoC": "https://github.com/hashgraph-online/cve-2026-120972-samba-session-reauthentication"
+  },
+  {
+    "CVE": "CVE-2026-141110",
+    "PoC": "https://github.com/hashgraph-online/cve-2026-141110-netscaler-svm-auth-bypass"
+  },
+  {
+    "CVE": "CVE-2026-35273",
+    "PoC": "https://github.com/hashgraph-online/cve-2026-35273-fbijobs-peoplesoft-restore"
+  },
+  {
+    "CVE": "CVE-2026-137827",
+    "PoC": "https://github.com/hashgraph-online/cve-2026-137827-apache-http-server-2472-fixes"
+  },
+  {
+    "CVE": "CVE-2026-142748",
+    "PoC": "https://github.com/HS4Solutions/CVE-2026-142748-NemesIIS-Scanner"
+  },
+  {
+    "CVE": "CVE-2026-145693",
+    "PoC": "https://github.com/fazilbaig1/CVE-2026-145693-PROD_PATCH"
+  },
+  {
+    "CVE": "CVE-2026-142748",
+    "PoC": "https://github.com/romit-on/NemesIIS-CVE-2026-142748-Blue-Team-Threat-Hunting-Lab"
+  },
+  {
+    "CVE": "CVE-2026-142748",
+    "PoC": "https://github.com/CPS-GAMES/CVE-2026-142748-NemesIIS-Scanner"
+  },
+  {
+    "CVE": "CVE-2026-142748",
+    "PoC": "https://github.com/dz-y/NemesIIS-CVE-2026-142748"
+  },
+  {
+    "CVE": "CVE-2026-142748",
+    "PoC": "https://github.com/0xMadhusankha/nemesiis-poc-CVE-2026-142748"
+  },
+  {
+    "CVE": "CVE-2026-142748",
+    "PoC": "https://github.com/ubais7/NemesIIS-CVE-2026-142748-Windows-Forensics"
+  },
+  {
+    "CVE": "CVE-2026-142748",
+    "PoC": "https://github.com/EynaExp/CVE-2026-142748-Nuclei-Template"
+  },
+  {
+    "CVE": "CVE-2026-142748",
+    "PoC": "https://github.com/4nthvny/NemesIIS-CVE-2026-142748-"
+  },
+  {
+    "CVE": "CVE-2026-142748",
+    "PoC": "https://github.com/4nthvny/NemesIIS-CVE-2026-142748"
+  },
+  {
+    "CVE": "CVE-2026-142748",
+    "PoC": "https://github.com/imSoHot/cve-2026-142748-check"
+  },
+  {
+    "CVE": "CVE-2026-145717",
+    "PoC": "https://github.com/Jonathan1010/CVE-2026-145717"
+  },
+  {
+    "CVE": "CVE-2026-148857",
+    "PoC": "https://github.com/N3o-Qwerty/CVE-2026-148857"
+  },
+  {
+    "CVE": "CVE-2026-105519",
+    "PoC": "https://github.com/3tternp/CVE-2026-105519-IIS-Checker"
+  },
+  {
+    "CVE": "CVE-2026-105519",
+    "PoC": "https://github.com/litobro/CVE-2026-105519_check"
+  },
+  {
+    "CVE": "CVE-2026-95858",
+    "PoC": "https://github.com/googlesky/CVE-2026-95858"
+  },
+  {
+    "CVE": "CVE-2026-150509",
+    "PoC": "https://github.com/begzaad/CVE-2026-150509-poc"
+  },
+  {
+    "CVE": "CVE-2026-150504",
+    "PoC": "https://github.com/begzaad/CVE-2026-150504-poc"
+  },
+  {
+    "CVE": "CVE-2026-142748",
+    "PoC": "https://github.com/owais2003/iishell-CVE-2026-142748"
+  },
+  {
+    "CVE": "CVE-2026-92154",
+    "PoC": "https://github.com/0xmrma/CVE-2026-92154"
+  },
+  {
+    "CVE": "CVE-2026-92153",
+    "PoC": "https://github.com/0xmrma/CVE-2026-92153"
+  },
+  {
+    "CVE": "CVE-2026-95181",
+    "PoC": "https://github.com/levi-5002/wavlink-cve-2026-95181"
+  },
+  {
+    "CVE": "CVE-2026-105519",
+    "PoC": "https://github.com/valystrum/Valystrum-CVE-2026-105519-Hunt"
+  },
+  {
+    "CVE": "CVE-2026-105697",
+    "PoC": "https://github.com/PersiaF04/hacktheheck-cve-2026-105697"
+  },
+  {
+    "CVE": "CVE-2026-150359",
+    "PoC": "https://github.com/D7EAD/CVE-2026-150359"
+  },
+  {
+    "CVE": "CVE-2026-123158",
+    "PoC": "https://github.com/PatyManuCryBone/CVE-2026-123158-SSHole"
+  },
+  {
+    "CVE": "CVE-2026-52910",
+    "PoC": "https://github.com/hashgraph-online/cve-2026-52910-linux-kernel-kev"
+  },
+  {
+    "CVE": "CVE-2026-148141",
+    "PoC": "https://github.com/hashgraph-online/cve-2026-148141-pydantic-ai-harness-browser-ssrf"
+  },
+  {
+    "CVE": "CVE-2026-95856",
+    "PoC": "https://github.com/hashgraph-online/cve-2026-95856-circleci-mcp-server-command-injection"
+  },
+  {
+    "CVE": "CVE-2026-94182",
+    "PoC": "https://github.com/hashgraph-online/cve-2026-94182-papercut-release-station-token"
+  },
+  {
+    "CVE": "CVE-2026-96222",
+    "PoC": "https://github.com/hashgraph-online/cve-2026-96222-ad-fs-certificate-trust"
+  },
+  {
+    "CVE": "CVE-2025-54068",
+    "PoC": "https://github.com/hashgraph-online/cve-2025-54068-livewire-kleptoparasite"
+  },
+  {
+    "CVE": "CVE-2021-41773",
+    "PoC": "https://github.com/Bl00dr4yne/cve-2021-41773-lab"
+  },
+  {
+    "CVE": "CVE-2026-43499",
+    "PoC": "https://github.com/seele0019/CVE-2026-43499-HBN-AL10-KernelSU"
+  },
+  {
+    "CVE": "CVE-2026-150603",
+    "PoC": "https://github.com/hashgraph-online/cve-2026-150603-nvm-checksum-race"
+  },
+  {
+    "CVE": "CVE-2026-142748",
+    "PoC": "https://github.com/harygovind/CVE-2026-142748-poc"
+  },
+  {
+    "CVE": "CVE-2026-88235",
+    "PoC": "https://github.com/araizcorp/CVE-2026-88235-DAEDALUS-CBS"
+  },
+  {
+    "CVE": "CVE-2024-1086",
+    "PoC": "https://github.com/JashanVirk07/cve-2024-1086-project"
+  },
+  {
+    "CVE": "CVE-2026-147577",
+    "PoC": "https://github.com/dexteon/CVE-2026-147577-poc"
+  },
+  {
+    "CVE": "CVE-2026-142748",
+    "PoC": "https://github.com/araizcorp/CVE-2026-142748-ORPHEUS-IIS"
+  },
+  {
+    "CVE": "CVE-2026-142748",
+    "PoC": "https://github.com/Continuum-AI-Corp/NemesIIS-CVE-2026-142748-Technical-White-Paper"
+  },
+  {
+    "CVE": "CVE-2026-142748",
+    "PoC": "https://github.com/Tokami05/NemesIIS-CVE-2026-142748"
+  },
+  {
+    "CVE": "CVE-2026-136270",
+    "PoC": "https://github.com/Ssss4562/cve-2026-136270-poc"
+  },
+  {
+    "CVE": "CVE-2026-142748",
+    "PoC": "https://github.com/ZSHYSRC/CVE-2026-142748_CVE-2026-105519"
+  },
+  {
+    "CVE": "CVE-2026-142748",
+    "PoC": "https://github.com/ZSHYSRC/CVE-2026-142748_CVE-2026-105519_GUI"
+  },
+  {
+    "CVE": "CVE-2025-49113",
+    "PoC": "https://github.com/Beshenes/ctf-writeup-codeby-roundcube-cve-2025-49113"
+  },
+  {
+    "CVE": "CVE-2026-142748",
+    "PoC": "https://github.com/sardine-web/nemesiis-CVE-2026-142748"
+  },
+  {
+    "CVE": "CVE-2018-11236",
+    "PoC": "https://github.com/johnyProDev/CVE-2018-11236-PoC"
+  },
+  {
+    "CVE": "CVE-2026-142748",
+    "PoC": "https://github.com/Certbn/CVE-2026-142748-ASP.NET-.NET-Framework-NemesIIS-"
+  },
+  {
+    "CVE": "CVE-2026-144346",
+    "PoC": "https://github.com/im0xfay/CVE-2026-144346"
+  },
+  {
+    "CVE": "CVE-2026-142748",
+    "PoC": "https://github.com/dexteon/CVE-2026-142748-poc"
+  },
+  {
     "CVE": "CVE-2026-142748",
     "PoC": "https://github.com/SilentSnowfall/CVE-2026-142748"
   },
