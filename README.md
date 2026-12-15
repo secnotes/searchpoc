@@ -63,7 +63,8 @@ Edit `config.json` to add/remove data sources:
   ],
   "recent": {
     "enabled": true,
-    "count": 100,
+    "window_days": 7,
+    "count": 2000,
     "first_seen_file": "data/first_seen.json"
   },
   "cve_info": {

@@ -10,7 +10,7 @@ import re
 import time
 import urllib.error
 import urllib.request
-from datetime import datetime
+from datetime import datetime, timedelta
 
 
 # A well-formed CVE ID, used to filter what gets embedded in the recent list.
@@ -277,18 +277,28 @@ def enrich_recent_cves(recent_list, cache_path):
     return fetched
 
 
-def compute_recent(cve_data, first_seen, count):
-    """Return the most recently added CVEs as [{cveId, date, pocCount}, ...].
+def compute_recent(cve_data, first_seen, count, window_days=None):
+    """Return the recently added CVEs as [{cveId, date, pocCount}, ...].
+
+    With a window: CVEs first seen within the last `window_days` calendar days
+    (today inclusive), then capped at `count` entries. Without a window (or when
+    the window would be empty), the top `count` by date regardless of age.
 
     Sorted by first-seen date descending, then CVE ID descending (ties), so the
     ordering matches the in-page search sort (newest CVE ID first within a date).
     """
     candidates = []
+    cutoff = None
+    if window_days:
+        today = datetime.now().date()
+        cutoff = (today - timedelta(days=window_days - 1)).isoformat()
     for cve_id in cve_data:
         if not is_valid_cve(cve_id):
             continue
         date = first_seen.get(cve_id)
         if not date:
+            continue
+        if cutoff and date < cutoff:
             continue
         candidates.append((cve_id, date))
     # ISO date strings sort lexicographically; reverse for newest first.
@@ -1373,6 +1383,10 @@ def main():
     recent_cfg = config.get('recent') or {}
     enabled = recent_cfg.get('enabled', True)
     count = int(recent_cfg.get('count', 50))
+    # Optional time window: only CVEs first seen within the last N days are
+    # eligible for the recent list. `count` still applies as a hard cap, so a
+    # spike day (a source back-fill) cannot blow up the embedded data.
+    window_days = int(recent_cfg.get('window_days', 0))
     fs_file = recent_cfg.get('first_seen_file', 'data/first_seen.json')
     if not os.path.isabs(fs_file):
         fs_file = os.path.join(config.get('_config_dir', ''), fs_file)
@@ -1398,8 +1412,10 @@ def main():
                 new_count += 1
         save_json_atomic(fs_file, first_seen)
         print(f"First-seen map: {new_count} new CVE(s) stamped, {len(first_seen)} total.")
-        recent_list = compute_recent(cve_data, first_seen, count)
-        print(f"Recently added: {len(recent_list)} CVE(s) embedded.")
+        recent_list = compute_recent(cve_data, first_seen, count, window_days or None)
+        window_note = f" within a {window_days}-day window" if window_days else ""
+        capped_note = f" (hard cap {count})" if len(recent_list) == count else ""
+        print(f"Recently added: {len(recent_list)} CVE(s) embedded{window_note}{capped_note}.")
 
         # Attach vendor/product info to the recently added CVEs (cached lookup
         # against CVE Services, with NVD as fallback). Needs network access on
