@@ -101997,6 +101997,10 @@
   },
   {
     "CVE": "CVE-2011-1668",
+    "PoC": "http://secpod.org/advisories/SECPOD_AWCM_XSS.txt"
+  },
+  {
+    "CVE": "CVE-2011-1668",
     "PoC": "http://securityreason.com/securityalert/8193"
   },
   {
@@ -104501,7 +104505,15 @@
   },
   {
     "CVE": "CVE-2011-3393",
+    "PoC": "http://secpod.org/advisories/SECPOD_MRS_SQL_XSS_Vuln.txt"
+  },
+  {
+    "CVE": "CVE-2011-3393",
     "PoC": "http://securityreason.com/securityalert/8376"
+  },
+  {
+    "CVE": "CVE-2011-3394",
+    "PoC": "http://secpod.org/advisories/SECPOD_MRS_SQL_XSS_Vuln.txt"
   },
   {
     "CVE": "CVE-2011-3394",
@@ -109784,6 +109796,10 @@
     "PoC": "https://www.vulncheck.com/advisories/webpagetest-arbitrary-php-file-upload-rce"
   },
   {
+    "CVE": "CVE-2012-1005",
+    "PoC": "http://secpod.org/blog/?p=453"
+  },
+  {
     "CVE": "CVE-2012-10050",
     "PoC": "https://www.exploit-db.com/exploits/20111"
   },
@@ -109932,6 +109948,14 @@
     "PoC": "https://www.vulncheck.com/advisories/dolibarr-erp-crm-post-auth-os-command-injection"
   },
   {
+    "CVE": "CVE-2012-1006",
+    "PoC": "http://secpod.org/advisories/SecPod_Apache_Struts_Multiple_Parsistant_XSS_Vulns.txt"
+  },
+  {
+    "CVE": "CVE-2012-1006",
+    "PoC": "http://secpod.org/blog/?p=450"
+  },
+  {
     "CVE": "CVE-2012-10060",
     "PoC": "https://raw.githubusercontent.com/rapid7/metasploit-framework/master/modules/exploits/windows/ssh/sysax_ssh_username.rb"
   },
@@ -109985,6 +110009,14 @@
   },
   {
     "CVE": "CVE-2012-1007",
+    "PoC": "http://secpod.org/advisories/SecPod_Apache_Struts_Multiple_Parsistant_XSS_Vulns.txt"
+  },
+  {
+    "CVE": "CVE-2012-1007",
+    "PoC": "http://secpod.org/blog/?p=450"
+  },
+  {
+    "CVE": "CVE-2012-1007",
     "PoC": "http://www.oracle.com/technetwork/security-advisory/cpuoct2016-2881722.html"
   },
   {
@@ -109993,7 +110025,19 @@
   },
   {
     "CVE": "CVE-2012-1008",
+    "PoC": "http://secpod.org/advisories/SecPod_Exploit_OfficeSIP_Server_DOS_Vuln.txt"
+  },
+  {
+    "CVE": "CVE-2012-1008",
     "PoC": "http://www.exploit-db.com/exploits/18453"
+  },
+  {
+    "CVE": "CVE-2012-1009",
+    "PoC": "http://secpod.org/advisories/SecPod_Exploit_NetSarang_Xlpd_Printer_Daemon_DoS_Vuln.txt"
+  },
+  {
+    "CVE": "CVE-2012-1009",
+    "PoC": "http://secpod.org/blog/?p=457"
   },
   {
     "CVE": "CVE-2012-1009",
@@ -110589,7 +110633,19 @@
   },
   {
     "CVE": "CVE-2012-1465",
+    "PoC": "http://secpod.org/blog/?p=484"
+  },
+  {
+    "CVE": "CVE-2012-1465",
     "PoC": "http://www.exploit-db.com/exploits/18541"
+  },
+  {
+    "CVE": "CVE-2012-1466",
+    "PoC": "http://secpod.org/advisories/SecPod_Netmechanica_NetDecision_Traffic_Grapher_Server_SourceCode_Disc_Vuln.txt"
+  },
+  {
+    "CVE": "CVE-2012-1466",
+    "PoC": "http://secpod.org/blog/?p=481"
   },
   {
     "CVE": "CVE-2012-1466",
@@ -115606,6 +115662,14 @@
   {
     "CVE": "CVE-2012-3755",
     "PoC": "http://packetstormsecurity.org/files/118231/Apple-QuickTime-7.7.2-Buffer-Overflow.html"
+  },
+  {
+    "CVE": "CVE-2012-3790",
+    "PoC": "http://secpod.org/advisories/SecPod_LogAnalyzer_XSS_Vuln.txt"
+  },
+  {
+    "CVE": "CVE-2012-3790",
+    "PoC": "http://secpod.org/blog/?p=504"
   },
   {
     "CVE": "CVE-2012-3791",
@@ -247586,6 +247650,10 @@
   {
     "CVE": "CVE-2017-18822",
     "PoC": "https://kb.netgear.com/000049043/Security-Advisory-for-Vertical-Privilege-Escalation-on-Some-Fully-Managed-Switches-PSV-2017-1944"
+  },
+  {
+    "CVE": "CVE-2017-18824",
+    "PoC": "https://kb.netgear.com/000049041/Security-Advisory-for-Directory-Traversal-on-Some-Fully-Managed-Switches-PSV-2017-1942"
   },
   {
     "CVE": "CVE-2017-18825",
@@ -522605,6 +522673,10 @@
   },
   {
     "CVE": "CVE-2022-27063",
+    "PoC": "https://drive.google.com/file/d/1GxOyX1JkG0trfdaCLfe06TR6WLIGoUXE/view?usp=sharing"
+  },
+  {
+    "CVE": "CVE-2022-27063",
     "PoC": "https://github.com/D4rkP0w4r/AeroCMS-Comment-Stored_XSS-Poc"
   },
   {
@@ -639160,6 +639232,10 @@
     "PoC": "https://sec-consult.com/vulnerability-lab/advisory/local-privilege-escalation-via-msi-installer-in-pdf24-creator-geek-software-gmbh/"
   },
   {
+    "CVE": "CVE-2023-49152",
+    "PoC": "https://patchstack.com/database/vulnerability/credit-tracker/wordpress-credit-tracker-plugin-1-1-17-cross-site-scripting-xss-vulnerability?_s_id=cve"
+  },
+  {
     "CVE": "CVE-2023-4918",
     "PoC": "https://github.com/keycloak/keycloak/security/advisories/GHSA-5q66-v53q-pm35"
   },
@@ -681918,6 +681994,10 @@
   {
     "CVE": "CVE-2024-3094",
     "PoC": "https://lwn.net/Articles/967180/"
+  },
+  {
+    "CVE": "CVE-2024-3094",
+    "PoC": "https://news.ycombinator.com/item?id=39865810"
   },
   {
     "CVE": "CVE-2024-3094",
@@ -748320,6 +748400,10 @@
     "PoC": "https://github.com/LX-LX88/cve/issues/10"
   },
   {
+    "CVE": "CVE-2025-12611",
+    "PoC": "https://vuldb.com/?id.330906"
+  },
+  {
     "CVE": "CVE-2025-12612",
     "PoC": "https://github.com/ProgramShowMaker/CVE/issues/1"
   },
@@ -782578,6 +782662,10 @@
   {
     "CVE": "CVE-2025-4288",
     "PoC": "https://vuldb.com/?submit.561625"
+  },
+  {
+    "CVE": "CVE-2025-42884",
+    "PoC": "https://onapsis.com/blog/cve-2025-42884-sap-netweaver-jndi-injection-rce/"
   },
   {
     "CVE": "CVE-2025-4292",
@@ -887696,6 +887784,10 @@
     "PoC": "https://issues.chromium.org/issues/568719352"
   },
   {
+    "CVE": "CVE-2026-110173",
+    "PoC": "https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-qxmq-65hh-cwch"
+  },
+  {
     "CVE": "CVE-2026-110179",
     "PoC": "https://wpscan.com/vulnerability/fed6e817-c046-4749-b594-4ff12240f666/"
   },
@@ -891022,6 +891114,10 @@
   {
     "CVE": "CVE-2026-11095",
     "PoC": "https://issues.chromium.org/issues/500293394"
+  },
+  {
+    "CVE": "CVE-2026-110950",
+    "PoC": "https://gitlab.eclipse.org/security/vulnerability-reports/-/work_items/1001"
   },
   {
     "CVE": "CVE-2026-110955",
@@ -900269,7 +900365,15 @@
   },
   {
     "CVE": "CVE-2026-112992",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-112992",
     "PoC": "https://issues.chromium.org/issues/514422784"
+  },
+  {
+    "CVE": "CVE-2026-112993",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-112993",
@@ -900277,7 +900381,15 @@
   },
   {
     "CVE": "CVE-2026-112994",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-112994",
     "PoC": "https://issues.chromium.org/issues/562962437"
+  },
+  {
+    "CVE": "CVE-2026-112995",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-112995",
@@ -900285,7 +900397,15 @@
   },
   {
     "CVE": "CVE-2026-112996",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-112996",
     "PoC": "https://issues.chromium.org/issues/563015686"
+  },
+  {
+    "CVE": "CVE-2026-112997",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-112997",
@@ -900293,7 +900413,15 @@
   },
   {
     "CVE": "CVE-2026-112998",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-112998",
     "PoC": "https://issues.chromium.org/issues/553134101"
+  },
+  {
+    "CVE": "CVE-2026-112999",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-1130",
@@ -900304,12 +900432,40 @@
     "PoC": "https://issues.chromium.org/issues/503614310"
   },
   {
+    "CVE": "CVE-2026-113000",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113001",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113002",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
     "CVE": "CVE-2026-113002",
     "PoC": "https://issues.chromium.org/issues/562225226"
   },
   {
     "CVE": "CVE-2026-113003",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113003",
     "PoC": "https://issues.chromium.org/issues/505024593"
+  },
+  {
+    "CVE": "CVE-2026-113004",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113005",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113006",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113006",
@@ -900317,7 +900473,19 @@
   },
   {
     "CVE": "CVE-2026-113007",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113007",
     "PoC": "https://issues.chromium.org/issues/553394270"
+  },
+  {
+    "CVE": "CVE-2026-113008",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113009",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-11301",
@@ -900325,7 +900493,19 @@
   },
   {
     "CVE": "CVE-2026-113010",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113010",
     "PoC": "https://issues.chromium.org/issues/518240362"
+  },
+  {
+    "CVE": "CVE-2026-113011",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113012",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113012",
@@ -900333,15 +900513,43 @@
   },
   {
     "CVE": "CVE-2026-113013",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113013",
     "PoC": "https://issues.chromium.org/issues/563814519"
+  },
+  {
+    "CVE": "CVE-2026-113014",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113014",
     "PoC": "https://issues.chromium.org/issues/502251640"
   },
   {
+    "CVE": "CVE-2026-113015",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113016",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
     "CVE": "CVE-2026-113016",
     "PoC": "https://issues.chromium.org/issues/523237501"
+  },
+  {
+    "CVE": "CVE-2026-113017",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113018",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113019",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113019",
@@ -900349,11 +900557,31 @@
   },
   {
     "CVE": "CVE-2026-113020",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113020",
     "PoC": "https://issues.chromium.org/issues/565838017"
+  },
+  {
+    "CVE": "CVE-2026-113021",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113022",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113022",
     "PoC": "https://issues.chromium.org/issues/494352583"
+  },
+  {
+    "CVE": "CVE-2026-113023",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113024",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113024",
@@ -900361,15 +900589,47 @@
   },
   {
     "CVE": "CVE-2026-113025",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113025",
     "PoC": "https://issues.chromium.org/issues/533113044"
+  },
+  {
+    "CVE": "CVE-2026-113026",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113027",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113027",
     "PoC": "https://issues.chromium.org/issues/505807063"
   },
   {
+    "CVE": "CVE-2026-113028",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113029",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113030",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
     "CVE": "CVE-2026-113030",
     "PoC": "https://issues.chromium.org/issues/561660149"
+  },
+  {
+    "CVE": "CVE-2026-113031",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113032",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113032",
@@ -900377,11 +900637,43 @@
   },
   {
     "CVE": "CVE-2026-113033",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113033",
     "PoC": "https://issues.chromium.org/issues/499869964"
+  },
+  {
+    "CVE": "CVE-2026-113034",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113035",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113035",
     "PoC": "https://issues.chromium.org/issues/498786597"
+  },
+  {
+    "CVE": "CVE-2026-113036",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113037",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113038",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113039",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113040",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113040",
@@ -900389,15 +900681,51 @@
   },
   {
     "CVE": "CVE-2026-113041",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113041",
     "PoC": "https://issues.chromium.org/issues/524319033"
+  },
+  {
+    "CVE": "CVE-2026-113042",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113043",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113044",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113044",
     "PoC": "https://issues.chromium.org/issues/559266116"
   },
   {
+    "CVE": "CVE-2026-113045",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113046",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
     "CVE": "CVE-2026-113046",
     "PoC": "https://issues.chromium.org/issues/562999635"
+  },
+  {
+    "CVE": "CVE-2026-113047",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113048",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113049",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113049",
@@ -900405,7 +900733,27 @@
   },
   {
     "CVE": "CVE-2026-113050",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113050",
     "PoC": "https://issues.chromium.org/issues/562655586"
+  },
+  {
+    "CVE": "CVE-2026-113051",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113052",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113053",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113054",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113054",
@@ -900413,7 +900761,15 @@
   },
   {
     "CVE": "CVE-2026-113055",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113055",
     "PoC": "https://issues.chromium.org/issues/340578708"
+  },
+  {
+    "CVE": "CVE-2026-113056",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113056",
@@ -900421,11 +900777,23 @@
   },
   {
     "CVE": "CVE-2026-113057",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113057",
     "PoC": "https://issues.chromium.org/issues/502710681"
   },
   {
     "CVE": "CVE-2026-113058",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113058",
     "PoC": "https://issues.chromium.org/issues/551059870"
+  },
+  {
+    "CVE": "CVE-2026-113059",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113059",
@@ -900436,12 +900804,36 @@
     "PoC": "https://issues.chromium.org/issues/504548949"
   },
   {
+    "CVE": "CVE-2026-113060",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113061",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113062",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
     "CVE": "CVE-2026-113062",
     "PoC": "https://issues.chromium.org/issues/562237871"
   },
   {
     "CVE": "CVE-2026-113063",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113063",
     "PoC": "https://issues.chromium.org/issues/562960821"
+  },
+  {
+    "CVE": "CVE-2026-113064",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113065",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113065",
@@ -900449,11 +900841,27 @@
   },
   {
     "CVE": "CVE-2026-113066",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113066",
     "PoC": "https://issues.chromium.org/issues/562223550"
   },
   {
     "CVE": "CVE-2026-113067",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113067",
     "PoC": "https://issues.chromium.org/issues/562999766"
+  },
+  {
+    "CVE": "CVE-2026-113068",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113069",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113069",
@@ -900461,15 +900869,63 @@
   },
   {
     "CVE": "CVE-2026-113070",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113070",
     "PoC": "https://issues.chromium.org/issues/499112419"
+  },
+  {
+    "CVE": "CVE-2026-113071",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113072",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113072",
     "PoC": "https://issues.chromium.org/issues/570638836"
   },
   {
+    "CVE": "CVE-2026-113073",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113074",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
     "CVE": "CVE-2026-113074",
     "PoC": "https://issues.chromium.org/issues/563003907"
+  },
+  {
+    "CVE": "CVE-2026-113075",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113076",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113077",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113078",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113079",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113080",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113081",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113081",
@@ -900477,7 +900933,15 @@
   },
   {
     "CVE": "CVE-2026-113082",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113082",
     "PoC": "https://issues.chromium.org/issues/556505644"
+  },
+  {
+    "CVE": "CVE-2026-113083",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113083",
@@ -900485,11 +900949,27 @@
   },
   {
     "CVE": "CVE-2026-113084",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113084",
     "PoC": "https://issues.chromium.org/issues/518099505"
   },
   {
     "CVE": "CVE-2026-113085",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113085",
     "PoC": "https://issues.chromium.org/issues/559776316"
+  },
+  {
+    "CVE": "CVE-2026-113086",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113087",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113087",
@@ -900497,7 +900977,15 @@
   },
   {
     "CVE": "CVE-2026-113088",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113088",
     "PoC": "https://issues.chromium.org/issues/563812927"
+  },
+  {
+    "CVE": "CVE-2026-113089",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113089",
@@ -900508,8 +900996,24 @@
     "PoC": "https://issues.chromium.org/issues/506392934"
   },
   {
+    "CVE": "CVE-2026-113090",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113091",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113092",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
     "CVE": "CVE-2026-113092",
     "PoC": "https://issues.chromium.org/issues/558377544"
+  },
+  {
+    "CVE": "CVE-2026-113093",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113093",
@@ -900517,7 +901021,15 @@
   },
   {
     "CVE": "CVE-2026-113094",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113094",
     "PoC": "https://issues.chromium.org/issues/497494634"
+  },
+  {
+    "CVE": "CVE-2026-113095",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113095",
@@ -900525,7 +901037,15 @@
   },
   {
     "CVE": "CVE-2026-113096",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113096",
     "PoC": "https://issues.chromium.org/issues/562238089"
+  },
+  {
+    "CVE": "CVE-2026-113097",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113097",
@@ -900533,7 +901053,15 @@
   },
   {
     "CVE": "CVE-2026-113098",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113098",
     "PoC": "https://issues.chromium.org/issues/548989584"
+  },
+  {
+    "CVE": "CVE-2026-113099",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113099",
@@ -900556,8 +901084,28 @@
     "PoC": "https://www.wolfssl.com/docs/security-vulnerabilities/"
   },
   {
+    "CVE": "CVE-2026-113100",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113101",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
     "CVE": "CVE-2026-113101",
     "PoC": "https://issues.chromium.org/issues/560749221"
+  },
+  {
+    "CVE": "CVE-2026-113102",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113103",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113104",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113104",
@@ -900565,7 +901113,19 @@
   },
   {
     "CVE": "CVE-2026-113105",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113105",
     "PoC": "https://issues.chromium.org/issues/501805751"
+  },
+  {
+    "CVE": "CVE-2026-113106",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113107",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113107",
@@ -900573,7 +901133,15 @@
   },
   {
     "CVE": "CVE-2026-113108",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113108",
     "PoC": "https://issues.chromium.org/issues/502299325"
+  },
+  {
+    "CVE": "CVE-2026-113109",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113109",
@@ -900581,11 +901149,27 @@
   },
   {
     "CVE": "CVE-2026-113110",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113110",
     "PoC": "https://issues.chromium.org/issues/553390794"
   },
   {
     "CVE": "CVE-2026-113111",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113111",
     "PoC": "https://issues.chromium.org/issues/563163857"
+  },
+  {
+    "CVE": "CVE-2026-113112",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113113",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113113",
@@ -900593,11 +901177,35 @@
   },
   {
     "CVE": "CVE-2026-113114",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113114",
     "PoC": "https://issues.chromium.org/issues/497087197"
+  },
+  {
+    "CVE": "CVE-2026-113115",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113116",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113117",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113118",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113118",
     "PoC": "https://issues.chromium.org/issues/513184498"
+  },
+  {
+    "CVE": "CVE-2026-113119",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-11312",
@@ -900608,8 +901216,20 @@
     "PoC": "https://github.com/bytedance/InfiniStore/issues/200"
   },
   {
+    "CVE": "CVE-2026-113120",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113121",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
     "CVE": "CVE-2026-113121",
     "PoC": "https://issues.chromium.org/issues/562909956"
+  },
+  {
+    "CVE": "CVE-2026-113122",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113122",
@@ -900617,7 +901237,19 @@
   },
   {
     "CVE": "CVE-2026-113123",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113123",
     "PoC": "https://issues.chromium.org/issues/551930637"
+  },
+  {
+    "CVE": "CVE-2026-113124",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113125",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113125",
@@ -900625,7 +901257,15 @@
   },
   {
     "CVE": "CVE-2026-113126",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113126",
     "PoC": "https://issues.chromium.org/issues/531182364"
+  },
+  {
+    "CVE": "CVE-2026-113127",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113127",
@@ -900633,11 +901273,31 @@
   },
   {
     "CVE": "CVE-2026-113128",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113128",
     "PoC": "https://issues.chromium.org/issues/537109293"
+  },
+  {
+    "CVE": "CVE-2026-113129",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113130",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113130",
     "PoC": "https://issues.chromium.org/issues/563004214"
+  },
+  {
+    "CVE": "CVE-2026-113131",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113132",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113132",
@@ -900645,7 +901305,15 @@
   },
   {
     "CVE": "CVE-2026-113133",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113133",
     "PoC": "https://issues.chromium.org/issues/565349184"
+  },
+  {
+    "CVE": "CVE-2026-113134",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113134",
@@ -900653,11 +901321,27 @@
   },
   {
     "CVE": "CVE-2026-113135",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113135",
     "PoC": "https://issues.chromium.org/issues/560251733"
   },
   {
     "CVE": "CVE-2026-113136",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113136",
     "PoC": "https://issues.chromium.org/issues/553114456"
+  },
+  {
+    "CVE": "CVE-2026-113137",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113138",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113138",
@@ -900665,11 +901349,31 @@
   },
   {
     "CVE": "CVE-2026-113139",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113139",
     "PoC": "https://issues.chromium.org/issues/536607604"
   },
   {
     "CVE": "CVE-2026-113140",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113140",
     "PoC": "https://issues.chromium.org/issues/536445815"
+  },
+  {
+    "CVE": "CVE-2026-113141",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113142",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113143",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113143",
@@ -900677,7 +901381,23 @@
   },
   {
     "CVE": "CVE-2026-113144",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113144",
     "PoC": "https://issues.chromium.org/issues/544498565"
+  },
+  {
+    "CVE": "CVE-2026-113145",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113146",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113147",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113147",
@@ -900685,7 +901405,15 @@
   },
   {
     "CVE": "CVE-2026-113148",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113148",
     "PoC": "https://issues.chromium.org/issues/518138781"
+  },
+  {
+    "CVE": "CVE-2026-113149",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113149",
@@ -900693,7 +901421,15 @@
   },
   {
     "CVE": "CVE-2026-113150",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113150",
     "PoC": "https://issues.chromium.org/issues/499250086"
+  },
+  {
+    "CVE": "CVE-2026-113151",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113151",
@@ -900701,7 +901437,15 @@
   },
   {
     "CVE": "CVE-2026-113152",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113152",
     "PoC": "https://issues.chromium.org/issues/523264945"
+  },
+  {
+    "CVE": "CVE-2026-113153",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113153",
@@ -900709,11 +901453,35 @@
   },
   {
     "CVE": "CVE-2026-113154",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113154",
     "PoC": "https://issues.chromium.org/issues/569127861"
+  },
+  {
+    "CVE": "CVE-2026-113155",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113156",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113157",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113157",
     "PoC": "https://issues.chromium.org/issues/563352515"
+  },
+  {
+    "CVE": "CVE-2026-113158",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113159",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113159",
@@ -900721,11 +901489,47 @@
   },
   {
     "CVE": "CVE-2026-113160",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113160",
     "PoC": "https://issues.chromium.org/issues/570203091"
+  },
+  {
+    "CVE": "CVE-2026-113161",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113162",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113162",
     "PoC": "https://issues.chromium.org/issues/513147880"
+  },
+  {
+    "CVE": "CVE-2026-113163",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113164",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113165",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113166",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113167",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113168",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113168",
@@ -900733,15 +901537,39 @@
   },
   {
     "CVE": "CVE-2026-113169",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113169",
     "PoC": "https://issues.chromium.org/issues/562955271"
+  },
+  {
+    "CVE": "CVE-2026-113170",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113170",
     "PoC": "https://issues.chromium.org/issues/562236428"
   },
   {
+    "CVE": "CVE-2026-113171",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113172",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
     "CVE": "CVE-2026-113172",
     "PoC": "https://issues.chromium.org/issues/515451922"
+  },
+  {
+    "CVE": "CVE-2026-113173",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113174",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113174",
@@ -900749,15 +901577,43 @@
   },
   {
     "CVE": "CVE-2026-113175",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113175",
     "PoC": "https://issues.chromium.org/issues/568822820"
+  },
+  {
+    "CVE": "CVE-2026-113176",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113177",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113177",
     "PoC": "https://issues.chromium.org/issues/559795243"
   },
   {
+    "CVE": "CVE-2026-113178",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113179",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
     "CVE": "CVE-2026-11318",
     "PoC": "https://github.com/Cr0wld3r/CVE-2026-11318"
+  },
+  {
+    "CVE": "CVE-2026-113180",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113181",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113181",
@@ -900765,11 +901621,31 @@
   },
   {
     "CVE": "CVE-2026-113182",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113182",
     "PoC": "https://issues.chromium.org/issues/562994234"
   },
   {
     "CVE": "CVE-2026-113183",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113183",
     "PoC": "https://issues.chromium.org/issues/507227196"
+  },
+  {
+    "CVE": "CVE-2026-113184",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113185",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113186",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113186",
@@ -900777,11 +901653,35 @@
   },
   {
     "CVE": "CVE-2026-113187",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113187",
     "PoC": "https://issues.chromium.org/issues/553845833"
+  },
+  {
+    "CVE": "CVE-2026-113188",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113189",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-11319",
     "PoC": "https://github.com/actuator/com.ticktick.task/"
+  },
+  {
+    "CVE": "CVE-2026-113190",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113191",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113192",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113192",
@@ -900789,11 +901689,31 @@
   },
   {
     "CVE": "CVE-2026-113193",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113193",
     "PoC": "https://issues.chromium.org/issues/559932543"
+  },
+  {
+    "CVE": "CVE-2026-113194",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113195",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113195",
     "PoC": "https://issues.chromium.org/issues/518055043"
+  },
+  {
+    "CVE": "CVE-2026-113196",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113197",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113197",
@@ -900801,7 +901721,15 @@
   },
   {
     "CVE": "CVE-2026-113198",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113198",
     "PoC": "https://issues.chromium.org/issues/498861195"
+  },
+  {
+    "CVE": "CVE-2026-113199",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113199",
@@ -900813,7 +901741,19 @@
   },
   {
     "CVE": "CVE-2026-113200",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113200",
     "PoC": "https://issues.chromium.org/issues/563350676"
+  },
+  {
+    "CVE": "CVE-2026-113201",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113202",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113202",
@@ -900821,15 +901761,43 @@
   },
   {
     "CVE": "CVE-2026-113203",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113203",
     "PoC": "https://issues.chromium.org/issues/562230438"
+  },
+  {
+    "CVE": "CVE-2026-113204",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113204",
     "PoC": "https://issues.chromium.org/issues/544328873"
   },
   {
+    "CVE": "CVE-2026-113205",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113206",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113207",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113208",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
     "CVE": "CVE-2026-113208",
     "PoC": "https://issues.chromium.org/issues/513774784"
+  },
+  {
+    "CVE": "CVE-2026-113209",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-11321",
@@ -900845,7 +901813,15 @@
   },
   {
     "CVE": "CVE-2026-113210",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113210",
     "PoC": "https://issues.chromium.org/issues/563354824"
+  },
+  {
+    "CVE": "CVE-2026-113211",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113211",
@@ -900853,7 +901829,31 @@
   },
   {
     "CVE": "CVE-2026-113212",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113212",
     "PoC": "https://issues.chromium.org/issues/572237007"
+  },
+  {
+    "CVE": "CVE-2026-113213",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113214",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113215",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113216",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113217",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113217",
@@ -900861,7 +901861,15 @@
   },
   {
     "CVE": "CVE-2026-113218",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113218",
     "PoC": "https://issues.chromium.org/issues/518003952"
+  },
+  {
+    "CVE": "CVE-2026-113219",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-11322",
@@ -900872,24 +901880,104 @@
     "PoC": "https://github.com/nesquena/hermes-webui/pull/3398"
   },
   {
+    "CVE": "CVE-2026-113220",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113221",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113222",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113223",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
     "CVE": "CVE-2026-113223",
     "PoC": "https://issues.chromium.org/issues/513735940"
+  },
+  {
+    "CVE": "CVE-2026-113224",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113225",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113226",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113227",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113227",
     "PoC": "https://issues.chromium.org/issues/563021080"
   },
   {
+    "CVE": "CVE-2026-113228",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113229",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113230",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113231",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
     "CVE": "CVE-2026-113231",
     "PoC": "https://issues.chromium.org/issues/477664550"
+  },
+  {
+    "CVE": "CVE-2026-113232",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113233",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113234",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113235",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113235",
     "PoC": "https://issues.chromium.org/issues/563352925"
   },
   {
+    "CVE": "CVE-2026-113236",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113237",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
     "CVE": "CVE-2026-113237",
     "PoC": "https://issues.chromium.org/issues/562978160"
+  },
+  {
+    "CVE": "CVE-2026-113238",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113239",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113239",
@@ -900916,20 +902004,76 @@
     "PoC": "https://github.com/placetopay/woocommerce-gateway-placetopay/releases/tag/3.2.2"
   },
   {
+    "CVE": "CVE-2026-113240",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113241",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113242",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
     "CVE": "CVE-2026-113242",
     "PoC": "https://issues.chromium.org/issues/550626693"
+  },
+  {
+    "CVE": "CVE-2026-113243",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113244",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113245",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113245",
     "PoC": "https://issues.chromium.org/issues/532985249"
   },
   {
+    "CVE": "CVE-2026-113246",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113247",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
     "CVE": "CVE-2026-113247",
     "PoC": "https://issues.chromium.org/issues/514508203"
   },
   {
+    "CVE": "CVE-2026-113248",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113249",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
     "CVE": "CVE-2026-11325",
     "PoC": "https://github.com/cloudflare/wrangler-action"
+  },
+  {
+    "CVE": "CVE-2026-113250",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113251",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113252",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113253",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113253",
@@ -900937,15 +902081,39 @@
   },
   {
     "CVE": "CVE-2026-113254",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113254",
     "PoC": "https://issues.chromium.org/issues/562955705"
+  },
+  {
+    "CVE": "CVE-2026-113255",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113256",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113256",
     "PoC": "https://issues.chromium.org/issues/498748871"
   },
   {
+    "CVE": "CVE-2026-113257",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113258",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
     "CVE": "CVE-2026-113258",
     "PoC": "https://issues.chromium.org/issues/562236876"
+  },
+  {
+    "CVE": "CVE-2026-113259",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113259",
@@ -900956,28 +902124,104 @@
     "PoC": "https://www.hacktron.ai/blog/hacking-openai-atlas-browser"
   },
   {
+    "CVE": "CVE-2026-113260",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113261",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113262",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113263",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
     "CVE": "CVE-2026-113263",
     "PoC": "https://issues.chromium.org/issues/497026542"
+  },
+  {
+    "CVE": "CVE-2026-113264",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113264",
     "PoC": "https://issues.chromium.org/issues/501786099"
   },
   {
+    "CVE": "CVE-2026-113265",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113266",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113267",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
     "CVE": "CVE-2026-113267",
     "PoC": "https://issues.chromium.org/issues/559707641"
+  },
+  {
+    "CVE": "CVE-2026-113268",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113269",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113270",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113271",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113271",
     "PoC": "https://issues.chromium.org/issues/571618833"
   },
   {
+    "CVE": "CVE-2026-113272",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113273",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
     "CVE": "CVE-2026-113273",
     "PoC": "https://issues.chromium.org/issues/561999377"
   },
   {
+    "CVE": "CVE-2026-113274",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113275",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
     "CVE": "CVE-2026-113275",
     "PoC": "https://issues.chromium.org/issues/502040109"
+  },
+  {
+    "CVE": "CVE-2026-113276",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113277",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113278",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113278",
@@ -900985,7 +902229,15 @@
   },
   {
     "CVE": "CVE-2026-113279",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113279",
     "PoC": "https://issues.chromium.org/issues/570093145"
+  },
+  {
+    "CVE": "CVE-2026-113280",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113280",
@@ -900993,7 +902245,23 @@
   },
   {
     "CVE": "CVE-2026-113281",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113281",
     "PoC": "https://issues.chromium.org/issues/498742883"
+  },
+  {
+    "CVE": "CVE-2026-113282",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113283",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113284",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113284",
@@ -901001,11 +902269,31 @@
   },
   {
     "CVE": "CVE-2026-113285",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113285",
     "PoC": "https://issues.chromium.org/issues/563355257"
+  },
+  {
+    "CVE": "CVE-2026-113286",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113287",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113287",
     "PoC": "https://issues.chromium.org/issues/562945664"
+  },
+  {
+    "CVE": "CVE-2026-113288",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113289",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113289",
@@ -901024,8 +902312,28 @@
     "PoC": "https://github.com/onnx/onnx-mlir/pull/3427"
   },
   {
+    "CVE": "CVE-2026-113290",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113291",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113292",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113293",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
     "CVE": "CVE-2026-113293",
     "PoC": "https://issues.chromium.org/issues/562040486"
+  },
+  {
+    "CVE": "CVE-2026-113294",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113294",
@@ -901033,7 +902341,15 @@
   },
   {
     "CVE": "CVE-2026-113295",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113295",
     "PoC": "https://issues.chromium.org/issues/568897206"
+  },
+  {
+    "CVE": "CVE-2026-113296",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113296",
@@ -901041,7 +902357,19 @@
   },
   {
     "CVE": "CVE-2026-113297",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113297",
     "PoC": "https://issues.chromium.org/issues/562237117"
+  },
+  {
+    "CVE": "CVE-2026-113298",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113299",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-1133",
@@ -901065,7 +902393,19 @@
   },
   {
     "CVE": "CVE-2026-113300",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113300",
     "PoC": "https://issues.chromium.org/issues/513468106"
+  },
+  {
+    "CVE": "CVE-2026-113301",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113302",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113302",
@@ -901073,7 +902413,15 @@
   },
   {
     "CVE": "CVE-2026-113303",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113303",
     "PoC": "https://issues.chromium.org/issues/574041825"
+  },
+  {
+    "CVE": "CVE-2026-113304",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113304",
@@ -901081,7 +902429,23 @@
   },
   {
     "CVE": "CVE-2026-113305",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113305",
     "PoC": "https://issues.chromium.org/issues/558464760"
+  },
+  {
+    "CVE": "CVE-2026-113306",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113307",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113308",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113308",
@@ -901089,7 +902453,15 @@
   },
   {
     "CVE": "CVE-2026-113309",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113309",
     "PoC": "https://issues.chromium.org/issues/568831768"
+  },
+  {
+    "CVE": "CVE-2026-113310",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113310",
@@ -901097,15 +902469,39 @@
   },
   {
     "CVE": "CVE-2026-113311",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113311",
     "PoC": "https://issues.chromium.org/issues/499365667"
+  },
+  {
+    "CVE": "CVE-2026-113312",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113312",
     "PoC": "https://issues.chromium.org/issues/439873332"
   },
   {
+    "CVE": "CVE-2026-113313",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113314",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
     "CVE": "CVE-2026-113314",
     "PoC": "https://issues.chromium.org/issues/562970433"
+  },
+  {
+    "CVE": "CVE-2026-113315",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113316",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113316",
@@ -901113,11 +902509,23 @@
   },
   {
     "CVE": "CVE-2026-113317",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113317",
     "PoC": "https://issues.chromium.org/issues/555337558"
   },
   {
     "CVE": "CVE-2026-113318",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113318",
     "PoC": "https://issues.chromium.org/issues/566136673"
+  },
+  {
+    "CVE": "CVE-2026-113319",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113319",
@@ -901129,7 +902537,15 @@
   },
   {
     "CVE": "CVE-2026-113320",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113320",
     "PoC": "https://issues.chromium.org/issues/429432679"
+  },
+  {
+    "CVE": "CVE-2026-113321",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113321",
@@ -901137,11 +902553,43 @@
   },
   {
     "CVE": "CVE-2026-113322",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113322",
     "PoC": "https://issues.chromium.org/issues/536639352"
+  },
+  {
+    "CVE": "CVE-2026-113323",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113324",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113324",
     "PoC": "https://issues.chromium.org/issues/563357593"
+  },
+  {
+    "CVE": "CVE-2026-113325",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113326",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113327",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113328",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113329",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-11333",
@@ -901152,8 +902600,20 @@
     "PoC": "https://github.com/tittuvarghese/CollegeManagementSystem/issues/2"
   },
   {
+    "CVE": "CVE-2026-113330",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113331",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
     "CVE": "CVE-2026-113331",
     "PoC": "https://issues.chromium.org/issues/562993085"
+  },
+  {
+    "CVE": "CVE-2026-113332",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113332",
@@ -901161,7 +902621,15 @@
   },
   {
     "CVE": "CVE-2026-113333",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113333",
     "PoC": "https://issues.chromium.org/issues/501370810"
+  },
+  {
+    "CVE": "CVE-2026-113334",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113334",
@@ -901169,7 +902637,15 @@
   },
   {
     "CVE": "CVE-2026-113335",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113335",
     "PoC": "https://issues.chromium.org/issues/518055882"
+  },
+  {
+    "CVE": "CVE-2026-113336",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113336",
@@ -901177,11 +902653,23 @@
   },
   {
     "CVE": "CVE-2026-113337",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113337",
     "PoC": "https://issues.chromium.org/issues/501680084"
   },
   {
     "CVE": "CVE-2026-113338",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113338",
     "PoC": "https://issues.chromium.org/issues/567175125"
+  },
+  {
+    "CVE": "CVE-2026-113339",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113339",
@@ -901197,11 +902685,31 @@
   },
   {
     "CVE": "CVE-2026-113340",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113340",
     "PoC": "https://issues.chromium.org/issues/564213722"
   },
   {
     "CVE": "CVE-2026-113341",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113341",
     "PoC": "https://issues.chromium.org/issues/569165786"
+  },
+  {
+    "CVE": "CVE-2026-113342",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113343",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-113344",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-113349",
@@ -914920,6 +916428,10 @@
     "PoC": "https://github.com/n-romanovich/usb-test/security/advisories/GHSA-cfrv-c9q2-7cr3"
   },
   {
+    "CVE": "CVE-2026-116777",
+    "PoC": "https://github.com/wazuh/wazuh/security/advisories/GHSA-2j4r-mf29-x4h5"
+  },
+  {
     "CVE": "CVE-2026-116778",
     "PoC": "https://github.com/FOGProject/fogproject/commit/3098e4423588951d8f0cedac79b9b102f036761e"
   },
@@ -919984,6 +921496,10 @@
     "PoC": "http://www.openwall.com/lists/oss-security/2026/12/08/3"
   },
   {
+    "CVE": "CVE-2026-118978",
+    "PoC": "https://github.com/OpenPrinting/cups/security/advisories/GHSA-2m9q-gg3x-c4xv"
+  },
+  {
     "CVE": "CVE-2026-118983",
     "PoC": "https://wpscan.com/vulnerability/1c001ad0-6230-4c36-b859-f2225a98f4a5/"
   },
@@ -924700,6 +926216,10 @@
     "PoC": "https://github.com/SAP/cloud-sdk-python/security/advisories/GHSA-28c8-457r-4cf6"
   },
   {
+    "CVE": "CVE-2026-120017",
+    "PoC": "https://onapsis.com/blog/cve-2026-120017-sap-netweaver-saml-auth-bypass/"
+  },
+  {
     "CVE": "CVE-2026-120019",
     "PoC": "https://github.com/BoldGrid/w3-total-cache/commit/35c6896332aff6b41888db0595cf09b4c98c814c"
   },
@@ -925270,6 +926790,10 @@
   {
     "CVE": "CVE-2026-120239",
     "PoC": "https://github.com/senxitoyshuyi-ui/HACKALL/blob/main/WAVLINK%20WN553X1-B%20Router/WAVLINK_WN553X1-B_wireguard_cli_command_injection.md"
+  },
+  {
+    "CVE": "CVE-2026-120239",
+    "PoC": "https://vuldb.com/submit/919250"
   },
   {
     "CVE": "CVE-2026-120240",
@@ -927178,6 +928702,14 @@
   {
     "CVE": "CVE-2026-12087",
     "PoC": "https://github.com/Perl/perl5/commit/de19a0b0ad1900fef976c5c1400bd8f11ec6c6cb.patch"
+  },
+  {
+    "CVE": "CVE-2026-120930",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
+  },
+  {
+    "CVE": "CVE-2026-120931",
+    "PoC": "https://chromereleases.googleblog.com/2026/10/stable-channel-update-for-desktop_02018666648.html"
   },
   {
     "CVE": "CVE-2026-120961",
@@ -930540,6 +932072,10 @@
     "PoC": "https://github.com/HKUDS/AI-Trader/pull/227"
   },
   {
+    "CVE": "CVE-2026-122033",
+    "PoC": "https://gitlab.eclipse.org/security/vulnerability-reports/-/work_items/1330"
+  },
+  {
     "CVE": "CVE-2026-122037",
     "PoC": "https://downloads.wordpress.org/plugin/woocommerce-jne.9.2.42.zip"
   },
@@ -932054,6 +933590,14 @@
   {
     "CVE": "CVE-2026-123068",
     "PoC": "https://wpscan.com/vulnerability/59235295-8a3f-498e-96ad-6ce01b4a485a/"
+  },
+  {
+    "CVE": "CVE-2026-123069",
+    "PoC": "https://gitlab.com/qemu-project/qemu/-/issues/4098"
+  },
+  {
+    "CVE": "CVE-2026-123071",
+    "PoC": "https://gitlab.com/qemu-project/qemu/-/issues/4191"
   },
   {
     "CVE": "CVE-2026-123084",
@@ -945484,6 +947028,14 @@
     "PoC": "https://rahulkarne.com/#/cve/CVE-2026-127222"
   },
   {
+    "CVE": "CVE-2026-127225",
+    "PoC": "https://github.com/xn0tsa/your-secrets-are-safe-with-me"
+  },
+  {
+    "CVE": "CVE-2026-127226",
+    "PoC": "https://github.com/xn0tsa/your-secrets-are-safe-with-me"
+  },
+  {
     "CVE": "CVE-2026-127227",
     "PoC": "https://bugzilla.redhat.com/show_bug.cgi?id=2572646"
   },
@@ -946502,6 +948054,10 @@
   {
     "CVE": "CVE-2026-128091",
     "PoC": "https://github.com/mcu-tools/mcuboot/security/advisories/GHSA-wx3x-935q-6rcf"
+  },
+  {
+    "CVE": "CVE-2026-128092",
+    "PoC": "https://github.com/mcu-tools/mcuboot/security/advisories/GHSA-vpm7-96qg-chmx"
   },
   {
     "CVE": "CVE-2026-128096",
@@ -953452,6 +955008,10 @@
     "PoC": "https://github.com/53AI/53AIHub/releases/tag/v0.5.5"
   },
   {
+    "CVE": "CVE-2026-130591",
+    "PoC": "https://hackmd.io/@hieuPenguinnn/53aihub-unauth-cross-tenant-file-preview-idor"
+  },
+  {
     "CVE": "CVE-2026-130592",
     "PoC": "https://github.com/thorsten/phpMyFAQ/blob/4.1.11/phpmyfaq/assets/templates/default/startpage.twig#L73-L76"
   },
@@ -955766,6 +957326,10 @@
   {
     "CVE": "CVE-2026-131046",
     "PoC": "https://issues.chromium.org/issues/575090111"
+  },
+  {
+    "CVE": "CVE-2026-131047",
+    "PoC": "https://issues.chromium.org/issues/574299586"
   },
   {
     "CVE": "CVE-2026-131050",
@@ -980157,6 +981721,10 @@
   },
   {
     "CVE": "CVE-2026-140329",
+    "PoC": "https://github.com/elixir-mint/mint/security/advisories/GHSA-3c5g-5rm7-34j5"
+  },
+  {
+    "CVE": "CVE-2026-140329",
     "PoC": "https://osv.dev/vulnerability/EEF-CVE-2026-140329"
   },
   {
@@ -980617,6 +982185,10 @@
   },
   {
     "CVE": "CVE-2026-140442",
+    "PoC": "https://github.com/ash-project/ash/security/advisories/GHSA-59wq-hgrm-hw43"
+  },
+  {
+    "CVE": "CVE-2026-140442",
     "PoC": "https://osv.dev/vulnerability/EEF-CVE-2026-140442"
   },
   {
@@ -980794,6 +982366,10 @@
   {
     "CVE": "CVE-2026-140986",
     "PoC": "https://gitlab.eclipse.org/security/vulnerability-reports/-/issues/872"
+  },
+  {
+    "CVE": "CVE-2026-140986",
+    "PoC": "https://gitlab.eclipse.org/security/vulnerability-reports/-/work_items/872"
   },
   {
     "CVE": "CVE-2026-140990",
@@ -982416,8 +983992,16 @@
     "PoC": "https://issues.chromium.org/issues/584307204"
   },
   {
+    "CVE": "CVE-2026-141684",
+    "PoC": "https://issues.chromium.org/issues/584330765"
+  },
+  {
     "CVE": "CVE-2026-141686",
     "PoC": "https://issues.chromium.org/issues/562002448"
+  },
+  {
+    "CVE": "CVE-2026-141688",
+    "PoC": "https://issues.chromium.org/issues/584005138"
   },
   {
     "CVE": "CVE-2026-141689",
@@ -982434,6 +984018,14 @@
   {
     "CVE": "CVE-2026-141692",
     "PoC": "https://issues.chromium.org/issues/569158181"
+  },
+  {
+    "CVE": "CVE-2026-141695",
+    "PoC": "https://issues.chromium.org/issues/585625642"
+  },
+  {
+    "CVE": "CVE-2026-141699",
+    "PoC": "https://issues.chromium.org/issues/586169898"
   },
   {
     "CVE": "CVE-2026-1417",
@@ -982456,6 +984048,10 @@
     "PoC": "https://vuldb.com/?submit.736543"
   },
   {
+    "CVE": "CVE-2026-141700",
+    "PoC": "https://issues.chromium.org/issues/585809454"
+  },
+  {
     "CVE": "CVE-2026-141701",
     "PoC": "https://issues.chromium.org/issues/584004657"
   },
@@ -982466,6 +984062,10 @@
   {
     "CVE": "CVE-2026-141704",
     "PoC": "https://issues.chromium.org/issues/577401909"
+  },
+  {
+    "CVE": "CVE-2026-141713",
+    "PoC": "https://issues.chromium.org/issues/577377858"
   },
   {
     "CVE": "CVE-2026-141714",
@@ -982544,6 +984144,10 @@
     "PoC": "https://issues.chromium.org/issues/582926979"
   },
   {
+    "CVE": "CVE-2026-141743",
+    "PoC": "https://issues.chromium.org/issues/566646405"
+  },
+  {
     "CVE": "CVE-2026-141745",
     "PoC": "https://issues.chromium.org/issues/582927496"
   },
@@ -982556,6 +984160,10 @@
     "PoC": "https://issues.chromium.org/issues/580857997"
   },
   {
+    "CVE": "CVE-2026-141750",
+    "PoC": "https://issues.chromium.org/issues/586219154"
+  },
+  {
     "CVE": "CVE-2026-141752",
     "PoC": "https://issues.chromium.org/issues/580866198"
   },
@@ -982566,6 +984174,14 @@
   {
     "CVE": "CVE-2026-141755",
     "PoC": "https://issues.chromium.org/issues/580873376"
+  },
+  {
+    "CVE": "CVE-2026-141757",
+    "PoC": "https://issues.chromium.org/issues/584944291"
+  },
+  {
+    "CVE": "CVE-2026-141758",
+    "PoC": "https://issues.chromium.org/issues/585394341"
   },
   {
     "CVE": "CVE-2026-141759",
@@ -982632,6 +984248,10 @@
     "PoC": "https://issues.chromium.org/issues/581371635"
   },
   {
+    "CVE": "CVE-2026-141792",
+    "PoC": "https://issues.chromium.org/issues/585624824"
+  },
+  {
     "CVE": "CVE-2026-141794",
     "PoC": "https://issues.chromium.org/issues/577088251"
   },
@@ -982666,6 +984286,10 @@
   {
     "CVE": "CVE-2026-141801",
     "PoC": "https://issues.chromium.org/issues/582925571"
+  },
+  {
+    "CVE": "CVE-2026-141802",
+    "PoC": "https://issues.chromium.org/issues/581369093"
   },
   {
     "CVE": "CVE-2026-141803",
@@ -982710,6 +984334,10 @@
   {
     "CVE": "CVE-2026-141818",
     "PoC": "https://issues.chromium.org/issues/577336108"
+  },
+  {
+    "CVE": "CVE-2026-141819",
+    "PoC": "https://issues.chromium.org/issues/565681452"
   },
   {
     "CVE": "CVE-2026-14182",
@@ -982772,12 +984400,20 @@
     "PoC": "https://issues.chromium.org/issues/583268206"
   },
   {
+    "CVE": "CVE-2026-141844",
+    "PoC": "https://issues.chromium.org/issues/577402226"
+  },
+  {
     "CVE": "CVE-2026-141845",
     "PoC": "https://issues.chromium.org/issues/584675195"
   },
   {
     "CVE": "CVE-2026-141846",
     "PoC": "https://issues.chromium.org/issues/581678461"
+  },
+  {
+    "CVE": "CVE-2026-141848",
+    "PoC": "https://issues.chromium.org/issues/571871625"
   },
   {
     "CVE": "CVE-2026-141849",
@@ -982822,6 +984458,18 @@
   {
     "CVE": "CVE-2026-14187",
     "PoC": "https://wpscan.com/vulnerability/fb006829-e298-4b22-9d62-293a3b917ccd/"
+  },
+  {
+    "CVE": "CVE-2026-141871",
+    "PoC": "https://issues.chromium.org/issues/574217654"
+  },
+  {
+    "CVE": "CVE-2026-141874",
+    "PoC": "https://issues.chromium.org/issues/586246587"
+  },
+  {
+    "CVE": "CVE-2026-141875",
+    "PoC": "https://issues.chromium.org/issues/566347708"
   },
   {
     "CVE": "CVE-2026-141876",
@@ -982906,6 +984554,10 @@
   {
     "CVE": "CVE-2026-141906",
     "PoC": "https://issues.chromium.org/issues/581367285"
+  },
+  {
+    "CVE": "CVE-2026-141908",
+    "PoC": "https://issues.chromium.org/issues/584279551"
   },
   {
     "CVE": "CVE-2026-14191",
@@ -985620,6 +987272,10 @@
     "PoC": "https://github.com/Rin471/CVE-/issues/3"
   },
   {
+    "CVE": "CVE-2026-142471",
+    "PoC": "https://vuldb.com/submit/1075801"
+  },
+  {
     "CVE": "CVE-2026-142472",
     "PoC": "https://github.com/freddy-newandyke/rk3518-malware-quarantine/blob/main/advisories/CVE_ADVISORIES.md"
   },
@@ -987429,6 +989085,10 @@
   },
   {
     "CVE": "CVE-2026-143855",
+    "PoC": "https://github.com/dashbitco/nimble_csv/security/advisories/GHSA-3v8g-8x3q-x59m"
+  },
+  {
+    "CVE": "CVE-2026-143855",
     "PoC": "https://osv.dev/vulnerability/EEF-CVE-2026-143855"
   },
   {
@@ -987504,6 +989164,10 @@
     "PoC": "https://github.com/OpenBMB/IoA/issues/25"
   },
   {
+    "CVE": "CVE-2026-143876",
+    "PoC": "https://github.com/team-alembic/ash_authentication/security/advisories/GHSA-7pf8-qvv7-crw7"
+  },
+  {
     "CVE": "CVE-2026-143881",
     "PoC": "https://jira.mongodb.org/browse/PHPC-2818"
   },
@@ -987530,6 +989194,14 @@
   {
     "CVE": "CVE-2026-143935",
     "PoC": "https://github.com/Zhaoyang-haha/BR-6208AC-cves/tree/main/03-formwlbasic-rootapmac-cmdinj"
+  },
+  {
+    "CVE": "CVE-2026-143945",
+    "PoC": "https://github.com/badrelhouari/cve-2026-143945"
+  },
+  {
+    "CVE": "CVE-2026-143945",
+    "PoC": "https://issues.chromium.org/issues/567483993"
   },
   {
     "CVE": "CVE-2026-14395",
@@ -989666,6 +991338,10 @@
   {
     "CVE": "CVE-2026-144493",
     "PoC": "https://cna.erlef.org/cves/CVE-2026-144493.html"
+  },
+  {
+    "CVE": "CVE-2026-144493",
+    "PoC": "https://github.com/elixir-mint/hpax/security/advisories/GHSA-w8f2-6855-r9xf"
   },
   {
     "CVE": "CVE-2026-144493",
@@ -995868,6 +997544,10 @@
     "PoC": "https://github.com/6Justdododo6/CVE/issues/27"
   },
   {
+    "CVE": "CVE-2026-147688",
+    "PoC": "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-vfc2-m2rg-f8r3"
+  },
+  {
     "CVE": "CVE-2026-14769",
     "PoC": "https://github.com/6Justdododo6/CVE/issues/28"
   },
@@ -996428,6 +998108,10 @@
     "PoC": "https://github.com/lilukun337/cve/issues/9"
   },
   {
+    "CVE": "CVE-2026-147971",
+    "PoC": "https://issues.chromium.org/issues/579591026"
+  },
+  {
     "CVE": "CVE-2026-147977",
     "PoC": "https://issues.chromium.org/issues/517151631"
   },
@@ -996770,6 +998454,10 @@
   {
     "CVE": "CVE-2026-148079",
     "PoC": "https://issues.chromium.org/issues/577801952"
+  },
+  {
+    "CVE": "CVE-2026-148080",
+    "PoC": "https://issues.chromium.org/issues/583907042"
   },
   {
     "CVE": "CVE-2026-148081",
@@ -997196,6 +998884,10 @@
     "PoC": "https://github.com/openemr/openemr/security/advisories/GHSA-h2wh-4wph-32fr"
   },
   {
+    "CVE": "CVE-2026-148907",
+    "PoC": "https://github.com/openemr/openemr/security/advisories/GHSA-h3gj-f6qg-hmmg"
+  },
+  {
     "CVE": "CVE-2026-148908",
     "PoC": "https://github.com/openemr/openemr/security/advisories/GHSA-hfc4-h46c-6rm5"
   },
@@ -997226,6 +998918,10 @@
   {
     "CVE": "CVE-2026-148927",
     "PoC": "https://github.com/openemr/openemr/security/advisories/GHSA-rq9f-v8xh-83jm"
+  },
+  {
+    "CVE": "CVE-2026-148930",
+    "PoC": "https://github.com/openemr/openemr/security/advisories/GHSA-vcpf-6w93-r33q"
   },
   {
     "CVE": "CVE-2026-148931",
@@ -997576,6 +999272,10 @@
     "PoC": "https://github.com/notrinos/NotrinosERP/security/advisories/GHSA-r8c5-9c3m-j6f5"
   },
   {
+    "CVE": "CVE-2026-149399",
+    "PoC": "https://github.com/HaschekSolutions/pictshare/security/advisories/GHSA-3hrw-cw8q-qggv"
+  },
+  {
     "CVE": "CVE-2026-14940",
     "PoC": "https://bugzilla.redhat.com/show_bug.cgi?id=2497697"
   },
@@ -997612,12 +999312,20 @@
     "PoC": "https://github.com/Admidio/admidio/security/advisories/GHSA-fwrq-76wv-7mvf"
   },
   {
+    "CVE": "CVE-2026-149475",
+    "PoC": "https://github.com/Admidio/admidio/security/advisories/GHSA-p8f3-jpqx-8p7f"
+  },
+  {
     "CVE": "CVE-2026-149476",
     "PoC": "https://github.com/Admidio/admidio/security/advisories/GHSA-hjh6-w5r9-vv37"
   },
   {
     "CVE": "CVE-2026-149478",
     "PoC": "https://github.com/Admidio/admidio/security/advisories/GHSA-wmp2-xwh6-2hvq"
+  },
+  {
+    "CVE": "CVE-2026-149485",
+    "PoC": "https://github.com/Admidio/admidio/security/advisories/GHSA-whmg-h3q7-gc83"
   },
   {
     "CVE": "CVE-2026-149490",
@@ -997686,6 +999394,10 @@
   {
     "CVE": "CVE-2026-149675",
     "PoC": "https://github.com/dwijitsolutions/laraadmin/issues/328"
+  },
+  {
+    "CVE": "CVE-2026-149679",
+    "PoC": "https://github.com/slimphp/Slim-Psr7/security/advisories/GHSA-fv8j-f4r5-c2gv"
   },
   {
     "CVE": "CVE-2026-14968",
@@ -997940,6 +999652,14 @@
     "PoC": "https://github.com/kkkk2222874/cve_ID_report/blob/main/IMOU_LC_TA4D/IMOU_LC_TA4D_5th/README.md"
   },
   {
+    "CVE": "CVE-2026-150295",
+    "PoC": "https://github.com/WWBN/AVideo/security/advisories/GHSA-whh2-8p2q-5598"
+  },
+  {
+    "CVE": "CVE-2026-150303",
+    "PoC": "https://github.com/actix/actix-web/security/advisories/GHSA-9w4r-xc43-v236"
+  },
+  {
     "CVE": "CVE-2026-150306",
     "PoC": "https://github.com/nezhahq/nezha/security/advisories/GHSA-wx5f-wmgm-ghf4"
   },
@@ -998076,6 +999796,14 @@
     "PoC": "https://wpscan.com/vulnerability/fc818fa4-5daa-430f-82da-0c96ec531ca3/"
   },
   {
+    "CVE": "CVE-2026-150458",
+    "PoC": "https://github.com/Zimo-666/cves/tree/main/blackvue-k970x-plus/01-gps-cgi-query-string-overflow"
+  },
+  {
+    "CVE": "CVE-2026-150459",
+    "PoC": "https://github.com/TurboGears/tg2/issues/160"
+  },
+  {
     "CVE": "CVE-2026-15046",
     "PoC": "https://wpscan.com/vulnerability/3d377332-e19e-42fa-9522-3fca239edede/"
   },
@@ -998164,8 +999892,16 @@
     "PoC": "https://github.com/elunez/eladmin/issues/934"
   },
   {
+    "CVE": "CVE-2026-150618",
+    "PoC": "https://github.com/weini587/CVE/issues/2#issue-6489809702"
+  },
+  {
     "CVE": "CVE-2026-15062",
     "PoC": "https://github.com/snowflakedb/snowpark-python/blob/main/CHANGELOG.md"
+  },
+  {
+    "CVE": "CVE-2026-150624",
+    "PoC": "https://github.com/mackron/miniaudio/issues/1151"
   },
   {
     "CVE": "CVE-2026-150638",
@@ -998240,8 +999976,16 @@
     "PoC": "https://www.ibm.com/support/pages/node/7283858"
   },
   {
+    "CVE": "CVE-2026-150680",
+    "PoC": "https://github.com/openemr/openemr/security/advisories/GHSA-h3gj-f6qg-hmmg"
+  },
+  {
     "CVE": "CVE-2026-150689",
     "PoC": "https://github.com/igordanchenko/yet-another-react-lightbox/security/advisories/GHSA-7cwh-v62c-p2vm"
+  },
+  {
+    "CVE": "CVE-2026-150695",
+    "PoC": "https://github.com/plougher/squashfs-tools/issues/410"
   },
   {
     "CVE": "CVE-2026-150695",
@@ -998252,12 +999996,48 @@
     "PoC": "https://github.com/qwer1230011108/vuln-reports/blob/main/brpms/03-%E5%AD%98%E5%82%A8XSS-purok.md"
   },
   {
+    "CVE": "CVE-2026-150699",
+    "PoC": "https://github.com/qwer1230011108/vuln-reports/blob/main/e-voting/03-%E5%90%8E%E5%8F%B0%E8%B6%8A%E6%9D%83%E8%87%AA%E6%8F%90%E6%9D%83.md"
+  },
+  {
+    "CVE": "CVE-2026-150711",
+    "PoC": "https://github.com/V0idTr4ce/iot-security-advisories/blob/690697e32c641b04e3a74309afa9879000a10feb/github_public_refs/d-link/dir-865l/2026.12.10-d-link-dir-865l-configuration-activation-service-command-injection.md"
+  },
+  {
+    "CVE": "CVE-2026-150713",
+    "PoC": "https://github.com/luben/zstd-jni/security/advisories/GHSA-6mmm-m5x8-3f7x"
+  },
+  {
+    "CVE": "CVE-2026-150713",
+    "PoC": "https://github.com/luben/zstd-jni/security/advisories/GHSA-gr85-4c6v-vhc8"
+  },
+  {
+    "CVE": "CVE-2026-150713",
+    "PoC": "https://github.com/luben/zstd-jni/security/advisories/GHSA-pr6c-c2f2-pxrx"
+  },
+  {
+    "CVE": "CVE-2026-150716",
+    "PoC": "https://github.com/luben/zstd-jni/security/advisories/GHSA-grxr-jpr2-94j9"
+  },
+  {
     "CVE": "CVE-2026-150718",
     "PoC": "https://github.com/user-attachments/files/34924278/poc_crx_no_stsc.zip"
   },
   {
     "CVE": "CVE-2026-150719",
     "PoC": "https://github.com/chenfan0/fideo-live-record/issues/86"
+  },
+  {
+    "CVE": "CVE-2026-150720",
+    "PoC": "https://github.com/BlueBubblesApp/bluebubbles-server/issues/858"
+  },
+  {
+    "CVE": "CVE-2026-150721",
+    "PoC": "https://github.com/BlueBubblesApp/bluebubbles-server/issues/859"
+  },
+  {
+    "CVE": "CVE-2026-150724",
+    "PoC": "https://github.com/vuln-1/vuln/blob/main/D-Link/E15_V1.20.01/report-1.md"
   },
   {
     "CVE": "CVE-2026-15074",
@@ -998270,6 +1000050,10 @@
   {
     "CVE": "CVE-2026-150746",
     "PoC": "https://github.com/qwuih/submit/issues/1"
+  },
+  {
+    "CVE": "CVE-2026-150762",
+    "PoC": "https://github.com/dgtlmoon/changedetection.io/security/advisories/GHSA-5j55-mrw9-6cw2"
   },
   {
     "CVE": "CVE-2026-150769",
@@ -998324,12 +1000108,20 @@
     "PoC": "https://wpscan.com/vulnerability/fc1d577b-abf9-4c15-a96d-14ebd894debc/"
   },
   {
+    "CVE": "CVE-2026-150802",
+    "PoC": "https://github.com/dolthub/dolt/issues/12089"
+  },
+  {
     "CVE": "CVE-2026-150803",
     "PoC": "https://github.com/OrchestratorInc/agent-orchestrator/issues/6687"
   },
   {
     "CVE": "CVE-2026-150804",
     "PoC": "https://github.com/open-gsd/gsd-core/issues/6146"
+  },
+  {
+    "CVE": "CVE-2026-150812",
+    "PoC": "https://github.com/wassim249/fastapi-langgraph-agent-production-ready-template/issues/94"
   },
   {
     "CVE": "CVE-2026-15105",
@@ -998848,6 +1000640,10 @@
     "PoC": "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-5m26-hpxm-c3jq"
   },
   {
+    "CVE": "CVE-2026-151896",
+    "PoC": "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-c4ch-fw9p-fgr2"
+  },
+  {
     "CVE": "CVE-2026-151897",
     "PoC": "https://github.com/AllenInstitute/bmtk/issues/499"
   },
@@ -999038,6 +1000834,14 @@
   {
     "CVE": "CVE-2026-152155",
     "PoC": "https://jira.xwiki.org/browse/XWIKI-24364"
+  },
+  {
+    "CVE": "CVE-2026-152159",
+    "PoC": "https://github.com/Zhaoyang-haha/NC63-cves/tree/main/03-http-param-parser-overflow"
+  },
+  {
+    "CVE": "CVE-2026-152161",
+    "PoC": "https://github.com/Zhaoyang-haha/NC63-cves/tree/main/05-tools-ping-injection"
   },
   {
     "CVE": "CVE-2026-152163",
@@ -999240,6 +1001044,18 @@
     "PoC": "https://github.com/EDM115/unzip-bot/security/advisories/GHSA-wvf6-7w7w-mf27"
   },
   {
+    "CVE": "CVE-2026-15264",
+    "PoC": "https://gitlab.com/qemu-project/qemu/-/issues/3940"
+  },
+  {
+    "CVE": "CVE-2026-152646",
+    "PoC": "https://github.com/avahi/avahi/issues/1041"
+  },
+  {
+    "CVE": "CVE-2026-152669",
+    "PoC": "https://github.com/sooperset/mcp-atlassian/security/advisories/GHSA-68x4-2r5j-m2jr"
+  },
+  {
     "CVE": "CVE-2026-152679",
     "PoC": "https://jira.xwiki.org/browse/XWIKI-24341"
   },
@@ -999308,6 +1001124,18 @@
     "PoC": "https://github.com/sooperset/mcp-atlassian/security/advisories/GHSA-5w8q-mmhc-55fp"
   },
   {
+    "CVE": "CVE-2026-152976",
+    "PoC": "https://github.com/sooperset/mcp-atlassian/security/advisories/GHSA-7vjf-5wh5-87q7"
+  },
+  {
+    "CVE": "CVE-2026-152977",
+    "PoC": "https://github.com/sooperset/mcp-atlassian/security/advisories/GHSA-8ffx-6c2g-75cc"
+  },
+  {
+    "CVE": "CVE-2026-152978",
+    "PoC": "https://github.com/sooperset/mcp-atlassian/security/advisories/GHSA-85p8-f4j5-j5jp"
+  },
+  {
     "CVE": "CVE-2026-15305",
     "PoC": "https://github.com/TYPO3/typo3/commit/817ad41cc9dd28aac0fc4d0fe16fc25d46dd554a"
   },
@@ -999318,6 +1001146,14 @@
   {
     "CVE": "CVE-2026-153062",
     "PoC": "https://github.com/0x4m4/hexstrike-ai/issues/302"
+  },
+  {
+    "CVE": "CVE-2026-153063",
+    "PoC": "https://github.com/jonschlinkert/gray-matter/issues/200"
+  },
+  {
+    "CVE": "CVE-2026-153065",
+    "PoC": "https://github.com/mattpocock/sandcastle/issues/1782"
   },
   {
     "CVE": "CVE-2026-15307",
@@ -999576,6 +1001412,10 @@
     "PoC": "https://github.com/zhayujie/CowAgent/issues/2874"
   },
   {
+    "CVE": "CVE-2026-153332",
+    "PoC": "https://github.com/kubernetes-client/javascript/security/advisories/GHSA-mj42-55pj-7cvp"
+  },
+  {
     "CVE": "CVE-2026-153337",
     "PoC": "https://github.com/leowolf-git/Submit/issues/9"
   },
@@ -999756,8 +1001596,52 @@
     "PoC": "https://wpscan.com/vulnerability/4cad269d-0146-4ca9-a1ae-55f02c8e5433/"
   },
   {
+    "CVE": "CVE-2026-154139",
+    "PoC": "https://github.com/qwq-nm/CVE/tree/main/CVE17"
+  },
+  {
+    "CVE": "CVE-2026-154140",
+    "PoC": "https://github.com/qwq-nm/CVE/tree/main/CVE19"
+  },
+  {
+    "CVE": "CVE-2026-154141",
+    "PoC": "https://github.com/qwq-nm/CVE/tree/main/CVE20"
+  },
+  {
+    "CVE": "CVE-2026-154143",
+    "PoC": "https://github.com/hestiacp/hestiacp/security/advisories/GHSA-q3m6-6pq7-2vgr"
+  },
+  {
+    "CVE": "CVE-2026-154146",
+    "PoC": "https://github.com/hestiacp/hestiacp/security/advisories/GHSA-whvg-4fmh-9rxg"
+  },
+  {
+    "CVE": "CVE-2026-154149",
+    "PoC": "https://github.com/i-QvQ-i/first-OvO/issues/15"
+  },
+  {
     "CVE": "CVE-2026-15415",
     "PoC": "https://github.com/awslabs/mcp/security/advisories/GHSA-6x7f-488g-75wm"
+  },
+  {
+    "CVE": "CVE-2026-154150",
+    "PoC": "https://github.com/i-QvQ-i/first-OvO/issues/16"
+  },
+  {
+    "CVE": "CVE-2026-154151",
+    "PoC": "https://github.com/i-QvQ-i/first-OvO/issues/17"
+  },
+  {
+    "CVE": "CVE-2026-154152",
+    "PoC": "https://github.com/i-QvQ-i/first-OvO/issues/18"
+  },
+  {
+    "CVE": "CVE-2026-154156",
+    "PoC": "https://github.com/murongchengshu/zhicheng_tan/blob/main/TorchServe_1.md"
+  },
+  {
+    "CVE": "CVE-2026-154159",
+    "PoC": "https://github.com/i-QvQ-i/first-OvO/issues/19"
   },
   {
     "CVE": "CVE-2026-15416",
@@ -999780,16 +1001664,44 @@
     "PoC": "https://github.com/i-QvQ-i/first-OvO/issues/20"
   },
   {
+    "CVE": "CVE-2026-154166",
+    "PoC": "https://github.com/LiveHelperChat/livehelperchat/security/advisories/GHSA-6vvg-4c78-r7qh"
+  },
+  {
     "CVE": "CVE-2026-154171",
     "PoC": "https://github.com/everruns/bashkit/commit/d71391802781ba8b7baf18ae6380b84d6c5e86cb"
+  },
+  {
+    "CVE": "CVE-2026-154175",
+    "PoC": "https://github.com/feincms/feincms/issues/753"
+  },
+  {
+    "CVE": "CVE-2026-154176",
+    "PoC": "https://github.com/feincms/feincms/issues/754"
+  },
+  {
+    "CVE": "CVE-2026-154177",
+    "PoC": "https://github.com/feincms/feincms/issues/755"
   },
   {
     "CVE": "CVE-2026-154179",
     "PoC": "https://github.com/getrebuild/rebuild/issues/1153"
   },
   {
+    "CVE": "CVE-2026-154184",
+    "PoC": "https://github.com/lilishop/lilishop/issues/153"
+  },
+  {
+    "CVE": "CVE-2026-154185",
+    "PoC": "https://github.com/lilishop/lilishop/issues/153"
+  },
+  {
     "CVE": "CVE-2026-1542",
     "PoC": "https://wpscan.com/vulnerability/d6e3041f-62e8-49ba-8806-59a1c07ec43d/"
+  },
+  {
+    "CVE": "CVE-2026-154200",
+    "PoC": "https://github.com/venomous-maker/Grav/issues/3"
   },
   {
     "CVE": "CVE-2026-154201",
@@ -999798,6 +1001710,10 @@
   {
     "CVE": "CVE-2026-154202",
     "PoC": "https://github.com/venomous-maker/Grav/issues/2"
+  },
+  {
+    "CVE": "CVE-2026-154219",
+    "PoC": "https://gitlab.eclipse.org/security/vulnerability-reports/-/work_items/866"
   },
   {
     "CVE": "CVE-2026-15422",
@@ -999820,6 +1001736,10 @@
     "PoC": "https://jira.xwiki.org/browse/XWIKI-24377"
   },
   {
+    "CVE": "CVE-2026-154294",
+    "PoC": "https://github.com/tomasilluminati/security-research/blob/main/CVE-2026-154294/README.md"
+  },
+  {
     "CVE": "CVE-2026-15430",
     "PoC": "https://blacksnufkin.github.io/posts/Hunting-the-Hunter-II/"
   },
@@ -999828,20 +1001748,56 @@
     "PoC": "https://github.com/tink-crypto/tink-java/issues/75"
   },
   {
+    "CVE": "CVE-2026-154345",
+    "PoC": "https://github.com/sigstore/cosign/security/advisories/GHSA-m887-h3mp-ww97"
+  },
+  {
+    "CVE": "CVE-2026-154348",
+    "PoC": "https://github.com/blueprintue/blueprintue-self-hosted-edition/security/advisories/GHSA-x2h9-99f2-9jq2"
+  },
+  {
     "CVE": "CVE-2026-154364",
     "PoC": "https://github.com/hauxir/imgpush/issues/65"
+  },
+  {
+    "CVE": "CVE-2026-154368",
+    "PoC": "https://github.com/featbit/featbit/issues/1048"
   },
   {
     "CVE": "CVE-2026-154372",
     "PoC": "https://github.com/signal18/replication-manager/security/advisories/GHSA-53fv-7vmr-vm8v"
   },
   {
+    "CVE": "CVE-2026-154377",
+    "PoC": "https://github.com/looplj/axonhub/security/advisories/GHSA-mhgh-8mjg-q657"
+  },
+  {
+    "CVE": "CVE-2026-154378",
+    "PoC": "https://github.com/jackwener/OpenCLI/issues/2573"
+  },
+  {
     "CVE": "CVE-2026-1544",
     "PoC": "https://github.com/master-abc/cve/issues/16"
   },
   {
+    "CVE": "CVE-2026-154417",
+    "PoC": "https://github.com/thientc/advisories/blob/main/next-firebase-auth-edge/NFAE-2026-03-redirecttologin-encoded-path-bypass.md"
+  },
+  {
+    "CVE": "CVE-2026-154418",
+    "PoC": "https://github.com/awinogrodzki/next-firebase-auth-edge/commit/05ac24e2ebf7c9f06456d6f41f8f6a1d19fbc228"
+  },
+  {
+    "CVE": "CVE-2026-154418",
+    "PoC": "https://github.com/thientc/advisories/blob/main/next-firebase-auth-edge/NFAE-2026-02-login-route-ignores-checkrevoked.md"
+  },
+  {
     "CVE": "CVE-2026-15442",
     "PoC": "https://github.com/wolfSSL/wolfssl/pull/10863"
+  },
+  {
+    "CVE": "CVE-2026-154432",
+    "PoC": "https://github.com/houseabsolute/ubi/security/advisories/GHSA-56xj-65jv-grxr"
   },
   {
     "CVE": "CVE-2026-154433",
@@ -999850,6 +1001806,10 @@
   {
     "CVE": "CVE-2026-15446",
     "PoC": "https://github.com/nosilver4u/ewww-image-optimizer/commit/4488aafaee9212db370a5ed2dcb9bad7912b897d"
+  },
+  {
+    "CVE": "CVE-2026-154484",
+    "PoC": "https://github.com/SigNoz/signoz/security/advisories/GHSA-gj55-r5x2-926r"
   },
   {
     "CVE": "CVE-2026-15449",
@@ -999920,6 +1001880,22 @@
     "PoC": "https://github.com/omarelshopky/cves/tree/main/eleveo/call-recording-software/CVE-2026-15472"
   },
   {
+    "CVE": "CVE-2026-154720",
+    "PoC": "https://github.com/fermiPy/fermipy/security/advisories/GHSA-x765-67g6-rwq7"
+  },
+  {
+    "CVE": "CVE-2026-154721",
+    "PoC": "https://github.com/fermiPy/fermipy/security/advisories/GHSA-x765-67g6-rwq7"
+  },
+  {
+    "CVE": "CVE-2026-154722",
+    "PoC": "https://github.com/vlachoudis/bCNC/issues/2013"
+  },
+  {
+    "CVE": "CVE-2026-154723",
+    "PoC": "https://github.com/krcb197/PeakRDL-python/security/advisories/GHSA-ppw6-g54f-vfwm"
+  },
+  {
     "CVE": "CVE-2026-154724",
     "PoC": "https://github.com/shibing624/agentica/issues/47"
   },
@@ -999940,12 +1001916,32 @@
     "PoC": "https://github.com/omarelshopky/cves/tree/main/eleveo/call-recording-software/CVE-2026-15474"
   },
   {
+    "CVE": "CVE-2026-154747",
+    "PoC": "https://github.com/FFmpeg/FFmpeg/commit/38230db7b908af34315cffe848a83989dbe1678e"
+  },
+  {
     "CVE": "CVE-2026-15475",
     "PoC": "https://winslow1984.com/books/cve-collection/page/minitool-partition-wizard-kernel-driver-pwdrviosys-local-privilege-escalation"
   },
   {
+    "CVE": "CVE-2026-154756",
+    "PoC": "https://github.com/FFmpeg/FFmpeg/commit/5975149603ba44f6b25ad9b64a859c5f0663c515"
+  },
+  {
     "CVE": "CVE-2026-15476",
     "PoC": "https://winslow1984.com/books/cve-collection/page/qiling-disk-master-kernel-driver-diskbckpsys-6-0-0-0-local-privilege-escalation"
+  },
+  {
+    "CVE": "CVE-2026-154764",
+    "PoC": "https://github.com/FFmpeg/FFmpeg/commit/6cf8bfb57dece3f932d5275be8e810de6042838b"
+  },
+  {
+    "CVE": "CVE-2026-154768",
+    "PoC": "https://github.com/FFmpeg/FFmpeg/blob/n9.0.2/libavcodec/vvc/dec.c#L1107-L1114"
+  },
+  {
+    "CVE": "CVE-2026-154769",
+    "PoC": "https://github.com/FFmpeg/FFmpeg/commit/ca1c1f29ce47e47e5cd1eff9fc9d2622b7a1eb0d"
   },
   {
     "CVE": "CVE-2026-15477",
@@ -999988,6 +1001984,42 @@
     "PoC": "https://github.com/kanboard/kanboard/issues/6022"
   },
   {
+    "CVE": "CVE-2026-154822",
+    "PoC": "https://github.com/minthcm/minthcm/security/advisories/GHSA-mw3g-j2v4-5qr8"
+  },
+  {
+    "CVE": "CVE-2026-154823",
+    "PoC": "https://github.com/aelassas/wexflow/security/advisories/GHSA-7cm5-j646-ffjq"
+  },
+  {
+    "CVE": "CVE-2026-154824",
+    "PoC": "https://github.com/seanmorley15/AdventureLog/commit/83d5145a3c1c040896d8e6b54c607e60793deb0a"
+  },
+  {
+    "CVE": "CVE-2026-154824",
+    "PoC": "https://github.com/seanmorley15/AdventureLog/security/advisories/GHSA-884j-3wwv-x5c4"
+  },
+  {
+    "CVE": "CVE-2026-154825",
+    "PoC": "https://github.com/monoscope-tech/monoscope/security/advisories/GHSA-qpp5-jx3w-x8f9"
+  },
+  {
+    "CVE": "CVE-2026-154826",
+    "PoC": "https://github.com/MertJSX/folderhost/security/advisories/GHSA-4cpm-9x4p-4c2v"
+  },
+  {
+    "CVE": "CVE-2026-154827",
+    "PoC": "https://github.com/monoscope-tech/monoscope/security/advisories/GHSA-cfm9-8f3r-vfmj"
+  },
+  {
+    "CVE": "CVE-2026-154828",
+    "PoC": "https://github.com/monoscope-tech/monoscope/security/advisories/GHSA-5f4r-4pc2-8vmg"
+  },
+  {
+    "CVE": "CVE-2026-154829",
+    "PoC": "https://github.com/walinejs/waline/security/advisories/GHSA-6g53-h3wf-jm7j"
+  },
+  {
     "CVE": "CVE-2026-15483",
     "PoC": "https://github.com/IOTRes/IOT_Firmware_Update/blob/main/Trendnet/TEW-821DAP_BO2.md"
   },
@@ -1000004,12 +1002036,44 @@
     "PoC": "https://github.com/IOTRes/IOT_Firmware_Update/blob/main/Trendnet/TEW-821DAP_CI3.md"
   },
   {
+    "CVE": "CVE-2026-154851",
+    "PoC": "https://github.com/Kembolle/Advisory/blob/main/advisory_stats_campaigns_sqli_EN.md"
+  },
+  {
+    "CVE": "CVE-2026-154853",
+    "PoC": "https://github.com/Kembolle/Advisory/blob/main/advisory_backup_path_traversal_EN.md"
+  },
+  {
+    "CVE": "CVE-2026-154854",
+    "PoC": "https://github.com/andersongonzaga/Advisory/blob/main/security_advisory_modified_shop_3_3_0.md"
+  },
+  {
     "CVE": "CVE-2026-15486",
     "PoC": "https://github.com/IOTRes/IOT_Firmware_Update/blob/main/Trendnet/TEW-821DAP_CI4.md"
   },
   {
+    "CVE": "CVE-2026-154861",
+    "PoC": "https://gist.github.com/king1998hw/adb93fee2e969fcc61af3e6c2e073415"
+  },
+  {
+    "CVE": "CVE-2026-154862",
+    "PoC": "https://gist.github.com/k4z01/1699d99319c77c951f91a039cbe47089"
+  },
+  {
+    "CVE": "CVE-2026-154866",
+    "PoC": "https://github.com/Kembolle/Advisory/blob/main/2026/scriptor/RS-ADV-2026-015-scriptor-upload-rce.md"
+  },
+  {
+    "CVE": "CVE-2026-154867",
+    "PoC": "https://github.com/Kembolle/Advisory/blob/main/2026/scriptor/RS-ADV-2026-016-scriptor-bruteforce-bypass.md"
+  },
+  {
     "CVE": "CVE-2026-15487",
     "PoC": "https://github.com/IOTRes/IOT_Firmware_Update/blob/main/Trendnet/TEW-821DAP_CI5.md"
+  },
+  {
+    "CVE": "CVE-2026-154875",
+    "PoC": "https://gist.github.com/JerryLinLinLin/813f9f04b11d0a1afcf1bb6621c9e4ee"
   },
   {
     "CVE": "CVE-2026-15488",
@@ -1000102,6 +1002166,10 @@
   {
     "CVE": "CVE-2026-15509",
     "PoC": "https://vuldb.com/vuln/377838/cti"
+  },
+  {
+    "CVE": "CVE-2026-155102",
+    "PoC": "https://jira.xwiki.org/browse/FILEMAN-145"
   },
   {
     "CVE": "CVE-2026-15511",
@@ -1000344,6 +1002412,10 @@
     "PoC": "https://github.com/will-moss/isaiah/pull/35"
   },
   {
+    "CVE": "CVE-2026-155413",
+    "PoC": "https://issues.chromium.org/issues/561655174"
+  },
+  {
     "CVE": "CVE-2026-15542",
     "PoC": "https://github.com/will-moss/isaiah/"
   },
@@ -1000354,6 +1002426,10 @@
   {
     "CVE": "CVE-2026-15542",
     "PoC": "https://github.com/will-moss/isaiah/pull/36"
+  },
+  {
+    "CVE": "CVE-2026-155438",
+    "PoC": "https://github.com/cure53/DOMPurify/security/advisories/GHSA-qm7q-q8h9-jg8q"
   },
   {
     "CVE": "CVE-2026-1555",
@@ -1000386,6 +1002462,10 @@
   {
     "CVE": "CVE-2026-15577",
     "PoC": "https://grafana.com/security/security-advisories/cve-2026-15577"
+  },
+  {
+    "CVE": "CVE-2026-15578",
+    "PoC": "https://gitlab.com/qemu-project/qemu/-/issues/3976"
   },
   {
     "CVE": "CVE-2026-15583",
@@ -1002426,6 +1004506,14 @@
   {
     "CVE": "CVE-2026-16285",
     "PoC": "https://wpscan.com/vulnerability/99a3a0a4-0e82-4388-88b2-72bd822904b5/"
+  },
+  {
+    "CVE": "CVE-2026-16288",
+    "PoC": "https://gitlab.com/qemu-project/qemu/-/issues/4039"
+  },
+  {
+    "CVE": "CVE-2026-16288",
+    "PoC": "https://gitlab.com/qemu-project/qemu/-/work_items/4039"
   },
   {
     "CVE": "CVE-2026-16289",
@@ -1005328,6 +1007416,10 @@
     "PoC": "https://github.com/HDFGroup/hdf5/commit/3fa6ed6e9dfeebbc784e21d8c48e31e35a8042bc"
   },
   {
+    "CVE": "CVE-2026-17588",
+    "PoC": "https://gitlab.com/qemu-project/qemu/-/issues/3926"
+  },
+  {
     "CVE": "CVE-2026-17591",
     "PoC": "https://bugzilla.redhat.com/show_bug.cgi?id=2554209"
   },
@@ -1006180,6 +1008272,10 @@
     "PoC": "https://wpscan.com/vulnerability/e1e8c313-f7ea-4f3a-85c0-4f33dfe0710d/"
   },
   {
+    "CVE": "CVE-2026-18054",
+    "PoC": "https://gitlab.com/qemu-project/qemu/-/issues/4094"
+  },
+  {
     "CVE": "CVE-2026-18056",
     "PoC": "https://github.com/hivepress/hivepress-authentication/commit/f97d9109002905cf57597d15c535d1155dc64657"
   },
@@ -1006294,6 +1008390,10 @@
   {
     "CVE": "CVE-2026-18202",
     "PoC": "https://wpscan.com/vulnerability/911d3b5a-0f03-4423-b4b0-84e588c323d8/"
+  },
+  {
+    "CVE": "CVE-2026-18204",
+    "PoC": "https://bugzilla.redhat.com/show_bug.cgi?id=2601620"
   },
   {
     "CVE": "CVE-2026-18216",
@@ -1071694,6 +1073794,10 @@
   {
     "CVE": "CVE-2026-40175",
     "PoC": "https://github.com/axios/axios/security/advisories/GHSA-fvcv-3m26-pcqx"
+  },
+  {
+    "CVE": "CVE-2026-40176",
+    "PoC": "https://bugzilla.redhat.com/show_bug.cgi?id=2458828"
   },
   {
     "CVE": "CVE-2026-40176",
@@ -1159468,6 +1161572,10 @@
     "PoC": "https://github.com/MISP/MISP/commit/df612166538e2979fae9f7eda88345ccc8fee761"
   },
   {
+    "CVE": "CVE-2026-61475",
+    "PoC": "https://gitlab.com/qemu-project/qemu/-/issues/3935"
+  },
+  {
     "CVE": "CVE-2026-61476",
     "PoC": "https://gitlab.com/qemu-project/qemu/-/work_items/3875"
   },
@@ -1167398,6 +1169506,10 @@
   {
     "CVE": "CVE-2026-6311",
     "PoC": "https://issues.chromium.org/issues/498201025"
+  },
+  {
+    "CVE": "CVE-2026-63110",
+    "PoC": "https://gitlab.com/qemu-project/qemu/-/issues/3974"
   },
   {
     "CVE": "CVE-2026-63111",
@@ -1175580,6 +1177692,10 @@
     "PoC": "https://gitlab.com/qemu-project/qemu/-/work_items/3881"
   },
   {
+    "CVE": "CVE-2026-66022",
+    "PoC": "https://gitlab.com/qemu-project/qemu/-/issues/4073"
+  },
+  {
     "CVE": "CVE-2026-66023",
     "PoC": "https://github.com/Caycon/cve-advisories/blob/main/2026/GLPI/CVE-2026-66023.md"
   },
@@ -1177038,6 +1179154,14 @@
   {
     "CVE": "CVE-2026-66898",
     "PoC": "https://github.com/canonical/lxd/security/advisories/GHSA-m857-c7gc-c984"
+  },
+  {
+    "CVE": "CVE-2026-66899",
+    "PoC": "https://gitlab.com/qemu-project/qemu/-/issues/4079"
+  },
+  {
+    "CVE": "CVE-2026-66899",
+    "PoC": "https://gitlab.com/qemu-project/qemu/-/work_items/4079"
   },
   {
     "CVE": "CVE-2026-66900",
@@ -1188400,6 +1190524,10 @@
     "PoC": "https://github.com/notepad-plus-plus/notepad-plus-plus/security/advisories/GHSA-f4rj-vqq4-wvg4"
   },
   {
+    "CVE": "CVE-2026-71860",
+    "PoC": "https://github.com/kubeflow/hub/security/advisories/GHSA-f85g-49hf-cp5c"
+  },
+  {
     "CVE": "CVE-2026-71861",
     "PoC": "https://github.com/chainguard-dev/sdk/commit/d27997d62aaffe85f905cce4cbe8cdebbd5e24eb"
   },
@@ -1198458,6 +1200586,10 @@
   {
     "CVE": "CVE-2026-74908",
     "PoC": "https://github.com/getgrav/grav/security/advisories/GHSA-66xf-ggf4-6hmc"
+  },
+  {
+    "CVE": "CVE-2026-74910",
+    "PoC": "http://www.openwall.com/lists/oss-security/2026/12/17/11"
   },
   {
     "CVE": "CVE-2026-74916",
@@ -1216070,6 +1218202,18 @@
   {
     "CVE": "CVE-2026-81486",
     "PoC": "https://github.com/bsmi021/mcp-file-context-server/issues/15"
+  },
+  {
+    "CVE": "CVE-2026-81487",
+    "PoC": "https://ntware.atlassian.net/wiki/spaces/SA/pages/14112948231/2026+Security+Advisory+Security+fixes+uniFLOW+Server"
+  },
+  {
+    "CVE": "CVE-2026-81488",
+    "PoC": "https://ntware.atlassian.net/wiki/spaces/SA/pages/14112948231/2026+Security+Advisory+Security+fixes+uniFLOW+Server"
+  },
+  {
+    "CVE": "CVE-2026-81489",
+    "PoC": "https://ntware.atlassian.net/wiki/spaces/SA/pages/14112948231/2026+Security+Advisory+Security+fixes+uniFLOW+Server"
   },
   {
     "CVE": "CVE-2026-8149",
@@ -1253696,6 +1255840,10 @@
     "PoC": "https://github.com/Foundry376/Mailspring/security/advisories/GHSA-px2g-jhg5-c6gh"
   },
   {
+    "CVE": "CVE-2026-93415",
+    "PoC": "https://github.com/taylanbakircioglu/haproxy-openmanager/security/advisories/GHSA-7rhv-c5pc-69r8"
+  },
+  {
     "CVE": "CVE-2026-93416",
     "PoC": "https://github.com/taylanbakircioglu/haproxy-openmanager/commit/520b69a1c60a1ff3ed580b18b1daf4d82d04e04e"
   },
@@ -1253706,6 +1255854,10 @@
   {
     "CVE": "CVE-2026-93416",
     "PoC": "https://github.com/taylanbakircioglu/haproxy-openmanager/security/advisories/GHSA-3vh4-gvxx-wm2p"
+  },
+  {
+    "CVE": "CVE-2026-93417",
+    "PoC": "https://github.com/kata-containers/kata-containers/security/advisories/GHSA-fgm4-mv68-h344"
   },
   {
     "CVE": "CVE-2026-9342",
@@ -1262292,6 +1264444,10 @@
     "PoC": "https://github.com/jgraph/drawio/security/advisories/GHSA-xc39-mcq4-fr4q"
   },
   {
+    "CVE": "CVE-2026-97376",
+    "PoC": "https://github.com/Athou/commafeed/security/advisories/GHSA-83jp-rww3-57rr"
+  },
+  {
     "CVE": "CVE-2026-97377",
     "PoC": "https://github.com/SuiteCRM/SuiteCRM-Core/commit/a11f50180d939f639cc468b5d536e8ad714dfb68"
   },
@@ -1262366,6 +1264522,10 @@
   {
     "CVE": "CVE-2026-9739",
     "PoC": "https://github.com/googleapis/mcp-toolbox/pull/3054"
+  },
+  {
+    "CVE": "CVE-2026-97392",
+    "PoC": "https://github.com/dcostenco/prism-coder/security/advisories/GHSA-g3wf-5xg2-c4vh"
   },
   {
     "CVE": "CVE-2026-97393",
